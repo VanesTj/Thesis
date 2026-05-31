@@ -1,0 +1,47 @@
+server:
+  port: 8219
+
+spring:
+  # cloud config (application name dan profiles akan menentukan file properties yang digunakan)
+  application:
+    name: main
+  profiles:
+    active: development
+  #    active: local
+
+  datasource:
+    hikari:
+      idle-timeout: 10000
+      max-lifetime: 30000
+      maximum-pool-size: 9
+      minimum-idle: 2
+    url: jdbc:oracle:thin:@127.0.0.1:1521:XE
+    username: anes
+    password: anes
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: none
+#  security:
+#    user:
+#      name: appdbmtg
+#      password: ENC(OkAaecjPcGkcYtphAs0R6CNjnqXPxMM2gdHhR9z91LXwLg+QN91m72udGuVknkfP)
+#  jpa:
+#    properties:
+#      hibernate:
+#        check_nullability: true
+
+
+#jasypt:
+#  encryptor:
+#    algorithm: PBEWithMD5AndDES
+#    iv-generator-classname: org.jasypt.iv.NoIvGenerator
+
+isProduction: false
+
+message-code-wsdl: '{
+    S001: "00|Success",
+    E001: "40|Invalid Request",
+    E002: "41|Internal Server Error",
+    E003: "14|Not Found"
+}'

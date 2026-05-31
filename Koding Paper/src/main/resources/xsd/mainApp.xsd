@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        xmlns:tns="http://www.company.com"
+        targetNamespace="http://www.company.com"
+        elementFormDefault="qualified">
+
+    <!-- REQUEST -->
+    <xs:element name="GetListUmurByNamaRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="nama" type="xs:string" minOccurs="0"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- RESPONSE -->
+    <xs:element name="GetListUmurByNamaResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="outputSchema" type="tns:GetListUmurByNamaOutputSchema" minOccurs="0"/>
+                <xs:element name="errorSchema" type="tns:ErrorSchema" minOccurs="0"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- OUTPUT -->
+    <xs:complexType name="GetListUmurByNamaOutputSchema">
+        <xs:sequence>
+            <xs:element name="nama" type="xs:string" minOccurs="0"/>
+            <xs:element name="umur" type="xs:int" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- ERROR -->
+    <xs:complexType name="ErrorSchema">
+        <xs:sequence>
+            <xs:element name="errorCode" type="xs:string" minOccurs="0"/>
+            <xs:element name="errorMessage" type="xs:string" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+</xs:schema>
