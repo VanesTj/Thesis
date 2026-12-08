@@ -1,0 +1,22 @@
+[
+  {
+    "text": "PASTEURIZED MILK, SKIM MILK, SALT, ACETIC ACID, SODIUM CITRATE, CALCIUM CHLORIDE, RENNET.",
+    "additives": [
+      {
+        "substance": "RENNET",
+        "cas": "9042-08-4",
+        "score": 0.6309
+      },
+      {
+        "substance": "CALCIUM CHLORIDE",
+        "cas": "10035-04-8",
+        "score": 0.6284
+      },
+      {
+        "substance": "SODIUM PECTINATE",
+        "cas": "9005-59-8",
+        "score": 0.5931
+      }
+    ]
+  }
+]

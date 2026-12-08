@@ -1,0 +1,22 @@
+[
+  {
+    "text": "ENRICHED UNBLEACHED WHEAT FLOUR (FLOUR, NIACIN, REDUCED IRON, THIAMIN MONONITRATE, RIBOFLAVIN), SUGAR, FRESH GINGER, BAKING SODA AND NATURAL FOOD COLORING.",
+    "additives": [
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6564
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6338
+      }
+    ]
+  }
+]

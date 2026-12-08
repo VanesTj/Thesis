@@ -1,0 +1,27 @@
+[
+  {
+    "text": "DARK CHOCOLATE (SUGAR, CHOCOLATE LIQUOR, COCOA BUTTER, SOY LECITHIN [EMULSIFIER], VANILLA), SEEDS (PURE CANE SUGAR AND PURE FOOD POWDERED CORNSTARCH, ARTIFICIAL COLORS {FD&C YELLOW #5, YELLOW #6, RED #40, RED #3, BLUE #1, BLUE #2})",
+    "additives": [
+      {
+        "substance": "HYDROXYLATED LECITHIN",
+        "cas": "8029-76-3",
+        "score": 0.6514
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6",
+        "cas": "2783-94-0",
+        "score": 0.6311
+      },
+      {
+        "substance": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+        "cas": "85665-33-4",
+        "score": 0.6272
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+        "cas": "977043-59-6",
+        "score": 0.566
+      }
+    ]
+  }
+]

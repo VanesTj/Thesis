@@ -1,0 +1,102 @@
+[
+  {
+    "text": "MARSHMALLOWS (CORN SYRUP, SUGAR, WATER, GELATIN, CORNSTARCH, HYDROXYPROPYL DISTARCH PHOSPHATE, SORBITOL, ARTIFICIAL FLAVOR, YELLOW 5, YELLOW 6, BLUE 1), SPRINKLES (SUGAR, CORNSTARCH, PARTIALLY HYDROGENATED PALM OIL, DEXTRIN, CARNAUBA WAX, SOY LECITHIN, YELLOW 5, RED 40, BLUE 1), CANDY EYES (GLUCOSE POWDER, CORNSTARCH, DEXTRIN, MAGNESIUM STEARATE, GUM ARABIC, ARTIFICIAL FLAVOR, CARNAUBA WAX, SHELLAC, YELLOW 5, RED 40, BLUE 1), GEL (SUGAR, WATER, CORN SYRUP, PARTIALLY HYDROGENATED PALM OIL, WHEY POWDER, SODIUM CASEINATE, ARTIFICIAL FLAVOR, MICROCRYSTALLINE CELLULOSE, GLYCERYL MONOSTEARATE, CARRAGEENAN, POTASSIUM SORBATE, SODIUM BENZOATE, YELLOW 5, RED 40, BLUE 1).",
+    "additives": [
+      {
+        "substance": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+        "cas": "455885-22-0",
+        "score": 0.7123
+      },
+      {
+        "substance": "MAGNESIUM STEARATE",
+        "cas": "557-04-0",
+        "score": 0.7094
+      },
+      {
+        "substance": "POTASSIUM SORBATE",
+        "cas": "24634-61-5",
+        "score": 0.698
+      },
+      {
+        "substance": "CARRAGEENAN",
+        "cas": "9000-07-1",
+        "score": 0.6975
+      },
+      {
+        "substance": "SODIUM CASEINATE",
+        "cas": "9005-46-3",
+        "score": 0.6879
+      },
+      {
+        "substance": "SODIUM BENZOATE",
+        "cas": "532-32-1",
+        "score": 0.67
+      },
+      {
+        "substance": "D-SORBITOL",
+        "cas": "50-70-4",
+        "score": 0.6672
+      },
+      {
+        "substance": "DEXTRIN",
+        "cas": "9004-53-9",
+        "score": 0.6657
+      },
+      {
+        "substance": "GLYCERYL MONOSTEARATE",
+        "cas": "31566-31-1",
+        "score": 0.6622
+      },
+      {
+        "substance": "CARNAUBA WAX (COPERNICIA CERIFERA (ARRUDA) MART.)",
+        "cas": "8015-86-9",
+        "score": 0.6546
+      },
+      {
+        "substance": "DEXTRANS (AVG M W LESS THAN 100,000)",
+        "cas": "9004-54-0",
+        "score": 0.6486
+      },
+      {
+        "substance": "SUCCINYLATED GELATIN",
+        "cas": "68915-24-2",
+        "score": 0.645
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH PHOSPHATE (FROM PHOSPHORUS OXYCHLORIDE)",
+        "cas": "977088-75-7",
+        "score": 0.6335
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CORNSTARCH",
+        "cas": "977050-51-3",
+        "score": 0.6328
+      },
+      {
+        "substance": "CORNSTARCH, WAXY",
+        "cas": "977050-52-4",
+        "score": 0.6315
+      },
+      {
+        "substance": "CELLULOSE, MICROCRYSTALLINE",
+        "cas": "977005-28-9",
+        "score": 0.6308
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.5851
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      }
+    ]
+  }
+]

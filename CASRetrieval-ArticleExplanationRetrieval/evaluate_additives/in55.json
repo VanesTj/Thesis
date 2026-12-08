@@ -1,0 +1,27 @@
+[
+  {
+    "text": "CARBONATED WATER, CITRIC ACID, NATURAL FLAVOR, POTASSIUM CITRATE, POTASSIUM BENZOATE (PRESERVATIVE), ASPARTAME, ACESULFAME POTASSIUM.",
+    "additives": [
+      {
+        "substance": "POTASSIUM BENZOATE",
+        "cas": "582-25-2",
+        "score": 0.7201
+      },
+      {
+        "substance": "ACESULFAME POTASSIUM",
+        "cas": "55589-62-3",
+        "score": 0.6658
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "POTASSIUM CITRATE",
+        "cas": "6100-05-6",
+        "score": 0.5997
+      }
+    ]
+  }
+]

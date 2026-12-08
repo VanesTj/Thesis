@@ -1,0 +1,47 @@
+[
+  {
+    "text": "SUGAR, HYDROGENATED COCONUT OIL, MALTODEXTRIN, NONFAT DRY MILK, SWEET WHEY, INSTANT TEA, NATURAL FLAVORS, CORN SYRUP SOLIDS, SODIUM CASEINATE, SALT, REFINERY SYRUP, HONEY, DIPOTASSIUM PHOSPHATE, SILICON DIOXIDE, MONO- AND DIGLYCERIDES, SOY LECITHIN, SPICE, SUCRALOSE.",
+    "additives": [
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6989
+      },
+      {
+        "substance": "SODIUM CASEINATE",
+        "cas": "9005-46-3",
+        "score": 0.6879
+      },
+      {
+        "substance": "DIPOTASSIUM PHOSPHATE",
+        "cas": "7758-11-4",
+        "score": 0.658
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "SILICON DIOXIDE",
+        "cas": "7631-86-9",
+        "score": 0.626
+      },
+      {
+        "substance": "SUCCISTEARIN",
+        "cas": "27216-62-2",
+        "score": 0.6089
+      },
+      {
+        "substance": "SOYBEAN OIL, HYDROGENATED",
+        "cas": "8016-70-4",
+        "score": 0.5518
+      }
+    ]
+  }
+]

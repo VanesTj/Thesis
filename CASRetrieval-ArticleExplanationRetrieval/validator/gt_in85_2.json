@@ -1,0 +1,101 @@
+{
+  "file_id": "in85_2.json",
+  "total_additives": 19,
+  "additives": [
+    {
+      "raw_text": "GELATIN",
+      "ins_number": null,
+      "fda_standard_name": "GELATIN"
+    },
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "HYDROXYPROPYL DISTARCH PHOSPHATE",
+      "ins_number": "1442",
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL DISTARCH PHOSPHATE"
+    },
+    {
+      "raw_text": "SORBITOL",
+      "ins_number": "420(i)",
+      "fda_standard_name": "D-SORBITOL"
+    },
+    {
+      "raw_text": "ARTIFICIAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "YELLOW 5",
+      "ins_number": "102",
+      "fda_standard_name": "FD&C YELLOW NO. 5"
+    },
+    {
+      "raw_text": "YELLOW 6",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6"
+    },
+    {
+      "raw_text": "BLUE 1",
+      "ins_number": "133",
+      "fda_standard_name": "FD&C BLUE NO. 1"
+    },
+    {
+      "raw_text": "CARNAUBA WAX",
+      "ins_number": "903",
+      "fda_standard_name": "CARNAUBA WAX (COPERNICIA CERIFERA (ARRUDA) MART.)"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "RED 40",
+      "ins_number": "129",
+      "fda_standard_name": "FD&C RED NO. 40"
+    },
+    {
+      "raw_text": "MAGNESIUM STEARATE",
+      "ins_number": "470(iii)",
+      "fda_standard_name": "MAGNESIUM STEARATE"
+    },
+    {
+      "raw_text": "GUM ARABIC",
+      "ins_number": "414",
+      "fda_standard_name": "ACACIA, GUM (ACACIA SENEGAL (L.) WILLD.)"
+    },
+    {
+      "raw_text": "SHELLAC",
+      "ins_number": "904",
+      "fda_standard_name": "SHELLAC, PURIFIED"
+    },
+    {
+      "raw_text": "MICROCRYSTALLINE CELLULOSE",
+      "ins_number": "460(i)",
+      "fda_standard_name": "CELLULOSE, MICROCRYSTALLINE"
+    },
+    {
+      "raw_text": "GLYCERYL MONOSTEARATE",
+      "ins_number": "471",
+      "fda_standard_name": "GLYCERYL MONOSTEARATE"
+    },
+    {
+      "raw_text": "CARRAGEENAN",
+      "ins_number": "407",
+      "fda_standard_name": "CARRAGEENAN"
+    },
+    {
+      "raw_text": "POTASSIUM SORBATE",
+      "ins_number": "202",
+      "fda_standard_name": "POTASSIUM SORBATE"
+    },
+    {
+      "raw_text": "SODIUM BENZOATE",
+      "ins_number": "211",
+      "fda_standard_name": "SODIUM BENZOATE"
+    }
+  ]
+}

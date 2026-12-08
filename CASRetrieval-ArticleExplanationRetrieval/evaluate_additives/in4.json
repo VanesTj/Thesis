@@ -1,0 +1,32 @@
+[
+  {
+    "text": "*GREEN BEANS, TURKEY BREAST WITH RIB MEAT (WATER, LESS THAN 2% POTATO STARCH, SEA SALT), *COOKED QUINOA, * FRENCH GREEN LENTILS, * MUSHROOMS, * CARROTS, WATER, *SHIITAKE MUSHROOMS, *WHITE WINE, *EXTRA VIRGIN OLIVE OIL, *WALNUTS, *CORN STARCH, *PARSLEY, SALT, *VEGETABLE FLAVOR (*CARROTS, *MUSHROOM, *SUNFLOWER OIL, *ONION), *THYME, *GARLIC PUREE, *BLACK PEPPER, *MUSHROOM FLAVOR (*MUSHROOMS, *GUM ARABIC, SEA SALT, *BUTTER), *GARLIC GRANULATED, *LEMON JUICE CONCENTRATE, *ROSEMARY.",
+    "additives": [
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.623
+      },
+      {
+        "substance": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+        "cas": "455885-22-0",
+        "score": 0.6162
+      },
+      {
+        "substance": "CORNSTARCH, WAXY",
+        "cas": "977050-52-4",
+        "score": 0.5799
+      },
+      {
+        "substance": "ROSEMARY (ROSEMARINUS OFFICINALIS L.)",
+        "cas": "977002-36-0",
+        "score": 0.5777
+      },
+      {
+        "substance": "PEPPER, BLACK (PIPER NIGRUM L.)",
+        "cas": "977051-62-9",
+        "score": 0.5724
+      }
+    ]
+  }
+]

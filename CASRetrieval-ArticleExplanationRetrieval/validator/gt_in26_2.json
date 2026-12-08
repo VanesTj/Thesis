@@ -1,0 +1,46 @@
+{
+  "file_id": "in26_2.json",
+  "total_additives": 8,
+  "additives": [
+    {
+      "raw_text": "WHEY PROTEIN CONCENTRATE",
+      "ins_number": null,
+      "fda_standard_name": "WHEY PROTEIN CONCENTRATE"
+    },
+    {
+      "raw_text": "MALTODEXTRIN",
+      "ins_number": null,
+      "fda_standard_name": "MALTODEXTRIN"
+    },
+    {
+      "raw_text": "PARSLEY (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "CORN ENDOSPERM OIL",
+      "ins_number": null,
+      "fda_standard_name": "CORN ENDOSPERM OIL"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "FERROUS L-LACTATE",
+      "ins_number": null,
+      "fda_standard_name": "FERROUS L-LACTATE"
+    },
+    {
+      "raw_text": "LACTIC ACID",
+      "ins_number": "270",
+      "fda_standard_name": "LACTIC ACID"
+    },
+    {
+      "raw_text": "LACTOSE, HYDROLYZED",
+      "ins_number": null,
+      "fda_standard_name": "LACTOSE, HYDROLYZED"
+    }
+  ]
+}

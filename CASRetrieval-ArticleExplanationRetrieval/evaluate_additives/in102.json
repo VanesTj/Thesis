@@ -1,0 +1,42 @@
+[
+  {
+    "text": "SUGAR, MISO (WATER, SOYBEANS, RICE, SALT, KOJI STARTER [ASPERGILLUS ORYZAE]), WATER, MOLASSES, DISTILLED VINEGAR, PUMPKIN, SALT, CONTAINS 2% OR LESS : GARLIC POWDER, CARAMEL COLOR, SESAME OIL, SPICES, SODIUM BENZOATE AND POTASSIUM SORBATE (PRESERVATIVES), XANTHAN GUM, NATURAL FLAVORS.",
+    "additives": [
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7458
+      },
+      {
+        "substance": "CARAMEL",
+        "cas": "8028-89-5",
+        "score": 0.6859
+      },
+      {
+        "substance": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+        "cas": "977001-99-2",
+        "score": 0.6327
+      },
+      {
+        "substance": "CALCIUM SORBATE",
+        "cas": "7492-55-9",
+        "score": 0.6325
+      },
+      {
+        "substance": "PEANUT OIL",
+        "cas": "8002-03-7",
+        "score": 0.5767
+      },
+      {
+        "substance": "RICE, MILLED",
+        "cas": "977083-18-3",
+        "score": 0.5693
+      },
+      {
+        "substance": "CARBOHYDRASE FROM ASPERGILLUS ORYZAE",
+        "cas": "977017-32-5",
+        "score": 0.5684
+      }
+    ]
+  }
+]

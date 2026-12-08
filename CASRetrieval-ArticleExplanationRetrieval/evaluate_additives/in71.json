@@ -1,0 +1,27 @@
+[
+  {
+    "text": "CULTURED PASTEURIZED NONFAT ORGANIC MILK, ORGANIC MILK, ORGANIC CREAM, SALT, TRICALCIUM PHOSPHATE, ORGANIC GUAR GUM, CITRIC ACID, ORGANIC LOCUST BEAN GUM, LIVE AND ACTIVE CULTURES, MICROBIAL ENZYMES (NON-ANIMAL, RENNETLESS).",
+    "additives": [
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.737
+      },
+      {
+        "substance": "LOCUST (CAROB) BEAN GUM",
+        "cas": "9000-40-2",
+        "score": 0.6577
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "CALCIUM PHOSPHATE, TRIBASIC",
+        "cas": "7758-87-4",
+        "score": 0.5844
+      }
+    ]
+  }
+]

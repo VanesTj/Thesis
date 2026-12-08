@@ -1,0 +1,147 @@
+[
+  {
+    "text": "SUGAR, WATER, BLEACHED ENRICHED WHEAT FLOUR (FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), VEGETABLE OIL (PALM, SOYBEAN, CANOLA AND/OR PALM KERNEL), RICE FLOUR, EGGS, FOOD STARCH-MODIFIED, CORNSTARCH, LEAVENING (SODIUM ACID PYROPHOSPHATE, BAKING SODA, MONOCALCIUM PHOSPHATE, SODIUM ALUMINUM PHOSPHATE, ALUMINUM SULFATE), CORN SYRUP, NONFAT MILK, EGG WHITES, SALT, PARTIALLY HYDROGENATED VEGETABLE OIL (SOYBEAN, COTTONSEED), WHEY, MONO- AND DIGLYCERIDES, WHEAT STARCH, SOY LECITHIN, POLYGLYCEROL ESTERS OF FATTY ACIDS, GUAR GUM, POLYSORBATE 60, POTASSIUM SORBATE (PRESERVATIVE), GLYCERIN, SODIUM CARBOXYMETHYLCELLULOSE, RED 40, GUM ARABIC, SODIUM STEAROYL LACTYLATE, DATEM, CONFECTIONER'S GLAZE, WHEAT PROTEIN ISOLATE, NATURAL & ARTIFICIAL FLAVORS, CARRAGEENAN GUM, RED 3, CALCIUM STEAROYL-2-LACTYLATE, TITANIUM DIOXIDE (COLOR), XANTHAN GUM, METHYLCELLULOSE, YELLOW 5, YELLOW 6.",
+    "additives": [
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.7973
+      },
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7458
+      },
+      {
+        "substance": "POTASSIUM SORBATE",
+        "cas": "24634-61-5",
+        "score": 0.7427
+      },
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.7351
+      },
+      {
+        "substance": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+        "cas": "455885-22-0",
+        "score": 0.7123
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6989
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6988
+      },
+      {
+        "substance": "POLYGLYCEROL ESTERS OF FATTY ACIDS",
+        "cas": "977050-69-3",
+        "score": 0.6975
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "WHEAT STARCH",
+        "cas": "977052-26-8",
+        "score": 0.672
+      },
+      {
+        "substance": "TITANIUM DIOXIDE",
+        "cas": "13463-67-7",
+        "score": 0.672
+      },
+      {
+        "substance": "CARRAGEENAN",
+        "cas": "9000-07-1",
+        "score": 0.6599
+      },
+      {
+        "substance": "SOYBEAN OIL, HYDROGENATED",
+        "cas": "8016-70-4",
+        "score": 0.6524
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "ALUM (DOUBLE SULFATE OF AL AND NH4, K, OR NA)",
+        "cas": "977007-61-6",
+        "score": 0.6436
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CORNSTARCH",
+        "cas": "977050-51-3",
+        "score": 0.6328
+      },
+      {
+        "substance": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+        "cas": "7785-88-8",
+        "score": 0.6294
+      },
+      {
+        "substance": "CALCIUM STEAROYL-2-LACTYLATE",
+        "cas": "5793-94-2",
+        "score": 0.6271
+      },
+      {
+        "substance": "SODIUM STEAROYL-2-LACTYLATE",
+        "cas": "25383-99-7",
+        "score": 0.6151
+      },
+      {
+        "substance": "CARBOXYMETHYL CELLULOSE, SODIUM SALT",
+        "cas": "9004-32-4",
+        "score": 0.6038
+      },
+      {
+        "substance": "COTTONSEED FLOUR, PARTIALLY DEFATTED, COOKED",
+        "cas": "977050-54-6",
+        "score": 0.602
+      },
+      {
+        "substance": "GLYCERIN",
+        "cas": "56-81-5",
+        "score": 0.5929
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      },
+      {
+        "substance": "CELLULOSE, METHYL",
+        "cas": "9004-67-5",
+        "score": 0.5676
+      },
+      {
+        "substance": "SOY PROTEIN, ISOLATE",
+        "cas": "977076-84-8",
+        "score": 0.5571
+      },
+      {
+        "substance": "CORN ENDOSPERM OIL",
+        "cas": "977010-50-6",
+        "score": 0.5513
+      }
+    ]
+  }
+]

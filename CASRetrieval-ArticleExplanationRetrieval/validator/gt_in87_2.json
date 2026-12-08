@@ -1,0 +1,16 @@
+{
+  "file_id": "in87_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "POTASSIUM SORBATE",
+      "ins_number": "202",
+      "fda_standard_name": "POTASSIUM SORBATE"
+    },
+    {
+      "raw_text": "SODIUM BENZOATE",
+      "ins_number": "211",
+      "fda_standard_name": "SODIUM BENZOATE"
+    }
+  ]
+}

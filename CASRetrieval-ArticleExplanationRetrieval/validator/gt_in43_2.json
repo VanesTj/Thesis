@@ -1,0 +1,16 @@
+{
+  "file_id": "in43_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "GINGER, OLEORESIN (ZINGIBER OFFICINALE ROSC.)",
+      "ins_number": null,
+      "fda_standard_name": "GINGER, OLEORESIN (ZINGIBER OFFICINALE ROSC.)"
+    },
+    {
+      "raw_text": "LEMON, EXTRACT (CITRUS LIMON (L.) BURM. F.)",
+      "ins_number": null,
+      "fda_standard_name": "LEMON, EXTRACT (CITRUS LIMON (L.) BURM. F.)"
+    }
+  ]
+}

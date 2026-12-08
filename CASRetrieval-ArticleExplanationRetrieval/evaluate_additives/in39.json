@@ -1,0 +1,17 @@
+[
+  {
+    "text": "CASHEWS, VEGETABLE OIL, (PEANUT, COTTONSEED, SOYBEAN AND/OR SUNFLOWER SEED), SEA SALT.",
+    "additives": [
+      {
+        "substance": "COTTONSEED FLOUR, PARTIALLY DEFATTED, COOKED",
+        "cas": "977050-54-6",
+        "score": 0.6276
+      },
+      {
+        "substance": "SHEANUT OIL",
+        "cas": "977159-94-6",
+        "score": 0.5639
+      }
+    ]
+  }
+]

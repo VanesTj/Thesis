@@ -1,0 +1,36 @@
+{
+  "file_id": "in28_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "WHEAT STARCH",
+      "ins_number": null,
+      "fda_standard_name": "WHEAT STARCH"
+    },
+    {
+      "raw_text": "HYDROXYLATED LECITHIN",
+      "ins_number": null,
+      "fda_standard_name": "HYDROXYLATED LECITHIN"
+    },
+    {
+      "raw_text": "ASCORBIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "ASCORBIC ACID"
+    },
+    {
+      "raw_text": "YEASTS",
+      "ins_number": null,
+      "fda_standard_name": "YEASTS"
+    },
+    {
+      "raw_text": "WHEAT GLUTEN",
+      "ins_number": null,
+      "fda_standard_name": "WHEAT GLUTEN"
+    },
+    {
+      "raw_text": "ENZYMES, BACTERIAL",
+      "ins_number": null,
+      "fda_standard_name": "ENZYMES, BACTERIAL"
+    }
+  ]
+}

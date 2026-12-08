@@ -1,0 +1,188 @@
+[
+  {
+    "text": "MADE OF: SORBITOL, GUM BASE, GLYCEROL, NATURAL AND ARTIFICIAL FLAVORS; LESS THAN 2% OF: HYDROGENATED STARCH HYDROLYSATE, MALIC ACID, ASPARTAME-ACESULFAME, SOY LECITHIN, MANNITOL, CITRIC ACID, SUCRALOSE, ACESULFAME K, BHT (TO MAINTAIN FRESHNESS), COLOR (YELLOW 6 LAKE).",
+    "additives": [
+      {
+        "substance": "MANNITOL",
+        "cas": "69-65-8",
+        "score": 0.668
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "FD&C YELLOW NO. 5, ALUMINUM LAKE",
+        "cas": "12225-21-7",
+        "score": 0.6559
+      },
+      {
+        "substance": "MALIC ACID",
+        "cas": "617-48-1",
+        "score": 0.637
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6, ALUMINUM LAKE",
+        "cas": "15790-07-5",
+        "score": 0.6362
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.6272
+      },
+      {
+        "substance": "D-SORBITOL",
+        "cas": "50-70-4",
+        "score": 0.6245
+      },
+      {
+        "substance": "CITRIC AND FATTY ACID ESTERS OF GLYCEROL",
+        "cas": "97593-31-2",
+        "score": 0.6223
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH",
+        "cas": "977186-03-0",
+        "score": 0.6166
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+        "cas": "977043-59-6",
+        "score": 0.6139
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  ACETYLATED DISTARCH GLYCEROL",
+        "cas": "53123-84-5",
+        "score": 0.6045
+      },
+      {
+        "substance": "SUCCISTEARIN",
+        "cas": "27216-62-2",
+        "score": 0.6035
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6, CALCIUM LAKE",
+        "cas": "977083-04-7",
+        "score": 0.6012
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL DISTARCH GLYCEROL",
+        "cas": "59419-60-2",
+        "score": 0.6005
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH",
+        "cas": "977186-01-8",
+        "score": 0.5933
+      },
+      {
+        "substance": "GLYCERIN",
+        "cas": "56-81-5",
+        "score": 0.592
+      },
+      {
+        "substance": "FD&C BLUE NO. 1, ALUMINUM LAKE",
+        "cas": "68921-42-6",
+        "score": 0.5918
+      },
+      {
+        "substance": "GLYCERYL PALMITOSTEARATE",
+        "cas": "8067-32-1",
+        "score": 0.5896
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH GLYCEROL",
+        "cas": "58944-89-1",
+        "score": 0.5862
+      },
+      {
+        "substance": "L-MENTHONE 1,2-GLYCEROL KETAL",
+        "cas": "977178-02-1",
+        "score": 0.5837
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE",
+        "cas": "977164-78-5",
+        "score": 0.5832
+      },
+      {
+        "substance": "FD&C YELLOW NO. 5, CALCIUM LAKE",
+        "cas": "977011-18-9",
+        "score": 0.579
+      },
+      {
+        "substance": "FD&C BLUE NO. 2, ALUMINUM LAKE",
+        "cas": "16521-38-3",
+        "score": 0.5757
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH",
+        "cas": "9049-76-7",
+        "score": 0.5739
+      },
+      {
+        "substance": "GLYCEROL TRIBUTYRATE",
+        "cas": "60-01-5",
+        "score": 0.565
+      },
+      {
+        "substance": "3-OXOHEXANOIC ACID DIGLYCERIDE",
+        "cas": "977148-06-3",
+        "score": 0.5646
+      },
+      {
+        "substance": "L-MALIC ACID",
+        "cas": "97-67-6",
+        "score": 0.5637
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL",
+        "cas": "977120-10-7",
+        "score": 0.5626
+      },
+      {
+        "substance": "GLYCERIN, SYNTHETIC",
+        "cas": "977091-53-4",
+        "score": 0.56
+      },
+      {
+        "substance": "3-OXOOCTANOIC ACID GLYCERIDE",
+        "cas": "128331-48-6",
+        "score": 0.5598
+      },
+      {
+        "substance": "MENTHONE 1,2-GLYCEROL KETAL",
+        "cas": "63187-91-7",
+        "score": 0.5593
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.5592
+      },
+      {
+        "substance": "GLYCERYL 5-HYDROXYDECANOATE",
+        "cas": "26446-31-1",
+        "score": 0.5542
+      },
+      {
+        "substance": "GLYCERYL 5-HYDROXYDODECANOATE",
+        "cas": "26446-32-2",
+        "score": 0.553
+      },
+      {
+        "substance": "3-OXODECANOIC ACID GLYCERIDE",
+        "cas": "128331-45-3",
+        "score": 0.5506
+      }
+    ]
+  }
+]
+

@@ -1,0 +1,22 @@
+[
+  {
+    "text": "FILTERED WATER, TOMATO PUREE (WATER, TOMATO PASTE), PASTA (SEMOLINA [WHEAT], WATER, EGG WHITE), VEGETABLE JUICE CONCENTRATE (CARROT JUICE CONCENTRATE, CELERY JUICE CONCENTRATE, RED BEET JUICE CONCENTRATE, PARSLEY JUICE, LETTUCE JUICE, WATERCRESS JUICE, SPINACH JUICE CONCENTRATE), CORNSTARCH, CREAM, CANE SUGAR, OLIVE OIL, SEA SALT, ONION POWDER, GARLIC POWDER.",
+    "additives": [
+      {
+        "substance": "CORNSTARCH",
+        "cas": "977050-51-3",
+        "score": 0.6328
+      },
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.5842
+      },
+      {
+        "substance": "GARLIC EXTRACT",
+        "cas": "8008-99-9",
+        "score": 0.5531
+      }
+    ]
+  }
+]

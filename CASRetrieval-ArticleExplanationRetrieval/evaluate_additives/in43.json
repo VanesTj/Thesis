@@ -1,0 +1,17 @@
+[
+  {
+    "text": "FILTERED WATER, ORGANIC LEMON, ORGANIC GINGER, ORGANIC AGAVE NECTAR, ORGANIC INULIN, BACILLUS COAGULANS GBI-30 6086 (PROBIOTIC)",
+    "additives": [
+      {
+        "substance": "GINGER, OLEORESIN (ZINGIBER OFFICINALE ROSC.)",
+        "cas": "8002-60-6",
+        "score": 0.6279
+      },
+      {
+        "substance": "LEMON, EXTRACT (CITRUS LIMON (L.) BURM. F.)",
+        "cas": "84929-31-7",
+        "score": 0.6149
+      }
+    ]
+  }
+]

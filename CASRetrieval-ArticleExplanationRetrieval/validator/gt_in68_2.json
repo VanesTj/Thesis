@@ -1,0 +1,46 @@
+{
+  "file_id": "in68_2.json",
+  "total_additives": 8,
+  "additives": [
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "THIAMIN MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "DEXTROSE",
+      "ins_number": null,
+      "fda_standard_name": "DEXTROSE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "VANILLA (VANILLA SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "VANILLA (VANILLA SPP.)"
+    },
+    {
+      "raw_text": "HIGH FRUCTOSE CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "HIGH FRUCTOSE CORN SYRUP"
+    }
+  ]
+}

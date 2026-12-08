@@ -1,0 +1,21 @@
+{
+  "file_id": "in10_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "SUCRALOSE",
+      "ins_number": "955",
+      "fda_standard_name": "SUCRALOSE"
+    }
+  ]
+}

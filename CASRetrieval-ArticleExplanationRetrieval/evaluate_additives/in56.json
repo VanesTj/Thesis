@@ -1,0 +1,17 @@
+[
+  {
+    "text": "WATER, BEEF, TOMATOES (WATER, TOMATO PASTE), CORN MEAL, CORN FLOUR, CONTAINS 2% OR LESS OF MODIFIED CORNSTARCH (CONTAINS ERYTHORBIC ACID), MASA FLOUR (GROUND YELLOW CORN, TRACE OF LIME), SALT, CHILI POWDER (CHILI PEPPERS, FLAVORING), PAPRIKA, SPICE.",
+    "additives": [
+      {
+        "substance": "PAPRIKA (CAPSICUM ANNUUM L.)",
+        "cas": "977006-45-3",
+        "score": 0.6048
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.5681
+      }
+    ]
+  }
+]

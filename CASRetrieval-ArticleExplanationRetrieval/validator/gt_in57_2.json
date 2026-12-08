@@ -1,0 +1,76 @@
+{
+  "file_id": "in57_2.json",
+  "total_additives": 14,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMIN MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "SODIUM ACID PYROPHOSPHATE",
+      "ins_number": "450(i)",
+      "fda_standard_name": "SODIUM ACID PYROPHOSPHATE"
+    },
+    {
+      "raw_text": "SODIUM BICARBONATE",
+      "ins_number": "500(ii)",
+      "fda_standard_name": "SODIUM BICARBONATE"
+    },
+    {
+      "raw_text": "MONOCALCIUM PHOSPHATE",
+      "ins_number": "341(i)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, MONOBASIC"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "CALCIUM PHOSPHATE",
+      "ins_number": "341",
+      "fda_standard_name": "CALCIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "CALCIUM CARBONATE",
+      "ins_number": "170(i)",
+      "fda_standard_name": "CALCIUM CARBONATE"
+    },
+    {
+      "raw_text": "VITAMIN A PALMITATE",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "PYRIDOXINE HYDROCHLORIDE",
+      "ins_number": null,
+      "fda_standard_name": "PYRIDOXINE HYDROCHLORIDE"
+    },
+    {
+      "raw_text": "CYANOCOBALAMIN",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN B-12"
+    }
+  ]
+}

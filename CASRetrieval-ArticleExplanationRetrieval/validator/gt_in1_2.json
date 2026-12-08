@@ -1,0 +1,11 @@
+{
+  "file_id": "in1_2.json",
+  "total_additives": 1,
+  "additives": [
+    {
+      "raw_text": "EDTA, CALCIUM DISODIUM",
+      "ins_number": null,
+      "fda_standard_name": "EDTA, CALCIUM DISODIUM"
+    }
+  ]
+}

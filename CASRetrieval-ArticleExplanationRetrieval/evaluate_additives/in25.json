@@ -1,0 +1,17 @@
+[
+  {
+    "text": "SHRIMP, WATER, SODIUM TRIPOLYPHOSPHATE (TO RETAIN MOISTURE), SODIUM BISULFITE (AS A PRESERVATIVE).",
+    "additives": [
+      {
+        "substance": "SODIUM BISULFITE",
+        "cas": "7631-90-5",
+        "score": 0.6151
+      },
+      {
+        "substance": "SODIUM TRIPOLYPHOSPHATE",
+        "cas": "7758-29-4",
+        "score": 0.6007
+      }
+    ]
+  }
+]

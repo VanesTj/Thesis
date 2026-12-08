@@ -1,0 +1,21 @@
+{
+  "file_id": "in60_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "MONOSODIUM GLUTAMATE",
+      "ins_number": "621",
+      "fda_standard_name": "MONOSODIUM GLUTAMATE"
+    },
+    {
+      "raw_text": "SODIUM ERYTHORBATE",
+      "ins_number": "316",
+      "fda_standard_name": "SODIUM ERYTHORBATE"
+    },
+    {
+      "raw_text": "SODIUM NITRITE",
+      "ins_number": "250",
+      "fda_standard_name": "SODIUM NITRITE"
+    }
+  ]
+}

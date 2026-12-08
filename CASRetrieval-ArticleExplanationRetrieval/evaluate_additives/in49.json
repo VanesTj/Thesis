@@ -1,0 +1,102 @@
+[
+  {
+    "text": "COOKED ENRICHED PASTA PRODUCT (WATER, ENRICHED PASTA PRODUCT [SEMOLINA WHEAT FLOUR, WATER, MUNICIPAL SOURCE, NIACIN, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID]), CHEESE SAUCE (WATER, NONFAT DRY MILK, MODIFIED FOOD STARCH, WHEY, SALT, CHEESE BLEND [GRANULAR, BLUE (MILK, CHEESE CULTURE, SALT, ENZYMES)], NATURAL FLAVORS [INCLUDING MILK AND AUTOLYZED YEAST EXTRACT], XANTHAN GUM, GUAR GUM, SODIUM STEAROYL LACTYLATE, CITRIC ACID, LACTIC ACID, NATURAL BUTTER FLAVOR, LIPOLYZED CREAM, MONO & DIGLYCERIDES [SOY], SODIUM PHOSPHATE, ENZYME-MODIFIED BUTTER, BUTTERFAT, SPICES, ANNATTO EXTRACT, FLAVOR, DEHYDRATED BUTTER, TURMERIC EXTRACT, POTASSIUM HYDROXIDE, LACTOSE POWDER, ANNATTO, TURMERIC).",
+    "additives": [
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.7797
+      },
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7458
+      },
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.7351
+      },
+      {
+        "substance": "POTASSIUM HYDROXIDE",
+        "cas": "1310-58-3",
+        "score": 0.6998
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6694
+      },
+      {
+        "substance": "BUTTER FAT, ENZYME-MODIFIED, WITH ADDED BUTYRIC ACID",
+        "cas": "977093-25-6",
+        "score": 0.6668
+      },
+      {
+        "substance": "TURMERIC, EXTRACT (CURCUMA LONGA L.)",
+        "cas": "84775-52-0",
+        "score": 0.6619
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "SODIUM STEAROYL-2-LACTYLATE",
+        "cas": "25383-99-7",
+        "score": 0.6151
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6129
+      },
+      {
+        "substance": "ANNATTO, EXTRACT (BIXA ORELLANA L.)",
+        "cas": "1393-63-1",
+        "score": 0.6102
+      },
+      {
+        "substance": "LACTIC ACID",
+        "cas": "50-21-5",
+        "score": 0.6033
+      },
+      {
+        "substance": "IRON, ELEMENTAL",
+        "cas": "7439-89-6",
+        "score": 0.5973
+      },
+      {
+        "substance": "TURMERIC, OLEORESIN (CURCUMA LONGA L.)",
+        "cas": "129828-29-1",
+        "score": 0.581
+      },
+      {
+        "substance": "BAKERS YEAST EXTRACT",
+        "cas": "8013-01-2",
+        "score": 0.5597
+      },
+      {
+        "substance": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+        "cas": "7785-88-8",
+        "score": 0.5543
+      }
+    ]
+  }
+]

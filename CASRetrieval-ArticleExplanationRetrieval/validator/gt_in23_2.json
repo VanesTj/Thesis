@@ -1,0 +1,151 @@
+{
+  "file_id": "in23_2.json",
+  "total_additives": 29,
+  "additives": [
+    {
+      "raw_text": "MALTODEXTRIN",
+      "ins_number": null,
+      "fda_standard_name": "MALTODEXTRIN"
+    },
+    {
+      "raw_text": "POTASSIUM IODIDE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM IODIDE"
+    },
+    {
+      "raw_text": "ZINC GLUCONATE",
+      "ins_number": null,
+      "fda_standard_name": "ZINC GLUCONATE"
+    },
+    {
+      "raw_text": "CALCIUM CASEINATE",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM CASEINATE"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "CARRAGEENAN",
+      "ins_number": "407",
+      "fda_standard_name": "CARRAGEENAN"
+    },
+    {
+      "raw_text": "PYRIDOXINE HYDROCHLORIDE",
+      "ins_number": null,
+      "fda_standard_name": "PYRIDOXINE HYDROCHLORIDE"
+    },
+    {
+      "raw_text": "FERRIC PHOSPHATE",
+      "ins_number": null,
+      "fda_standard_name": "FERRIC PHOSPHATE"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ETHOXYLATED"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "VITAMIN A PALMITATE",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "POTASSIUM POLYMETAPHOSPHATE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM POLYMETAPHOSPHATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "CYANOCOBALAMIN",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN B-12"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "CALCIUM PANTOTHENATE, CALCIUM CHLORIDE DOUBLE SALT",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM PANTOTHENATE, CALCIUM CHLORIDE DOUBLE SALT"
+    },
+    {
+      "raw_text": "SODIUM ASCORBATE",
+      "ins_number": "301",
+      "fda_standard_name": "SODIUM ASCORBATE"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 6, CALCIUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 6, CALCIUM LAKE"
+    },
+    {
+      "raw_text": "CELLULOSE GEL",
+      "ins_number": "460(i)",
+      "fda_standard_name": "CELLULOSE, MICROCRYSTALLINE"
+    },
+    {
+      "raw_text": "WHEY PROTEIN CONCENTRATE",
+      "ins_number": null,
+      "fda_standard_name": "WHEY PROTEIN CONCENTRATE"
+    },
+    {
+      "raw_text": "SUCCISTEARIN",
+      "ins_number": null,
+      "fda_standard_name": "SUCCISTEARIN"
+    },
+    {
+      "raw_text": "CALCIUM HEXAMETAPHOSPHATE",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM HEXAMETAPHOSPHATE"
+    },
+    {
+      "raw_text": "NIACINAMIDE",
+      "ins_number": null,
+      "fda_standard_name": "NIACINAMIDE"
+    },
+    {
+      "raw_text": "SODIUM PECTINATE",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM PECTINATE"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 6, ALUMINUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 6, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "MAGNESIUM PHOSPHATE",
+      "ins_number": "343",
+      "fda_standard_name": "MAGNESIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "MANGANOUS OXIDE",
+      "ins_number": null,
+      "fda_standard_name": "MANGANOUS OXIDE"
+    },
+    {
+      "raw_text": "POTASSIUM CAPRATE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM CAPRATE"
+    }
+  ]
+}

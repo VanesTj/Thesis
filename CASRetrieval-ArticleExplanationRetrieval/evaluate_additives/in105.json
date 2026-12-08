@@ -1,0 +1,52 @@
+[
+  {
+    "text": "WHEAT FLOUR, PALM FRUIT OIL, BROWN CANE SUGAR, EVAPORATED CANE SUGAR, CANDY PIECES [DARK CHOCOLATE (CANE SUGAR, CHOCOLATE, COCOA BUTTER, SOY LECITHIN, VANILLA), CANE SUGAR, NATURAL COLORS (SPIRULINA EXTRACT, TURMERIC OLEORESIN, BEET JUICE, BETA CAROTENE), GUM ARABIC, CORN SYRUP, CONFECTIONER'S GLAZE], CHOCOLATE CHIPS (CANE SUGAR, CHOCOLATE, COCOA BUTTER, SOY LECITHIN, VANILLA), ORGANIC EGGS, ORGANIC SKIM MILK, WATER, SALT, BAKING SODA, VANILLA EXTRACT, CANOLA OIL, NATURAL FLAVOR.",
+    "additives": [
+      {
+        "substance": "spirulina extract",
+        "cas": "977091-09-0",
+        "score": 0.7575
+      },
+      {
+        "substance": "TURMERIC, OLEORESIN (CURCUMA LONGA L.)",
+        "cas": "129828-29-1",
+        "score": 0.7196
+      },
+      {
+        "substance": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+        "cas": "455885-22-0",
+        "score": 0.7123
+      },
+      {
+        "substance": "VANILLA, EXTRACT (VANILLA SPP.)",
+        "cas": "8024-06-4",
+        "score": 0.6988
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+        "cas": "85665-33-4",
+        "score": 0.6272
+      },
+      {
+        "substance": "SUGAR BEET JUICE EXTRACT",
+        "cas": "977187-63-5",
+        "score": 0.6254
+      },
+      {
+        "substance": "BETA-CAROTENE",
+        "cas": "7235-40-7",
+        "score": 0.6201
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      }
+    ]
+  }
+]

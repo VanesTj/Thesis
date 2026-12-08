@@ -1,0 +1,17 @@
+[
+  {
+    "text": "BRUSSEL SPROUTS, GARLIC, OIL, BLACK PEPPER.",
+    "additives": [
+      {
+        "substance": "PEPPER, BLACK (PIPER NIGRUM L.)",
+        "cas": "977051-62-9",
+        "score": 0.6345
+      },
+      {
+        "substance": "GARLIC",
+        "cas": "977001-81-2",
+        "score": 0.5872
+      }
+    ]
+  }
+]

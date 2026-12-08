@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Sugar, Water, High Fructose Corn Syrup, Cocoa (Processed with Alkali), Contains less than 2% of: Caramel Color, Cocoa Powder, Brown Sugar, Salt, Potassium Sorbate (Preservative), Natural and Artificial Flavor, Artificial Flavor, Hydroxylated Soy Lecithin, Red 40. CONTAINS: SOY.",
+    "additives": [
+      {
+        "substance": "POTASSIUM SORBATE",
+        "cas": "24634-61-5",
+        "score": 0.7427
+      },
+      {
+        "substance": "HYDROXYLATED LECITHIN",
+        "cas": "8029-76-3",
+        "score": 0.6401
+      },
+      {
+        "substance": "COCOA WITH DIOCTYL SODIUM SULFOSUCCINATE",
+        "cas": "977038-67-7",
+        "score": 0.6186
+      },
+      {
+        "substance": "HIGH FRUCTOSE CORN SYRUP",
+        "cas": "977042-84-4",
+        "score": 0.5918
+      }
+    ]
+  }
+]

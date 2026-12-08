@@ -1,0 +1,21 @@
+{
+  "file_id": "in14_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "CALCIUM CHLORIDE",
+      "ins_number": "509",
+      "fda_standard_name": "CALCIUM CHLORIDE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "SODIUM BENZOATE",
+      "ins_number": "211",
+      "fda_standard_name": "SODIUM BENZOATE"
+    }
+  ]
+}

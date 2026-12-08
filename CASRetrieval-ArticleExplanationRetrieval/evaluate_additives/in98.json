@@ -1,0 +1,147 @@
+[
+  {
+    "text": "UNBLEACHED ENRICHED FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), WATER, LOW FAT MOZZARELLA CHEESE ([PASTEURIZED PART SKIM MILK, CULTURES, SALT, ENZYMES], NON-FAT MILK, MODIFIED FOOD STARCH*, *INGREDIENT NOT IN REGULAR MOZZARELLA CHEESE), CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURE, SALT, ENZYMES, ANNATTO [FOR COLOR]), TOMATO PASTE, PROVOLONE CHEESE (PASTEURIZED MILK, NONFAT MILK, CULTURES, SALT, ENZYMES). CONTAINS LESS THAN 2% OF: SOYBEAN OIL AND PARTIALLY HYDROGENATED SOYBEAN OIL, PALM OIL (WITH SOY LECITHIN, NATURAL AND ARTIFICIAL FLAVORS, BETA CAROTENE [FOR COLOR]), SUGAR, SEASONING (SALT, SUGAR, SPICES, ONION POWDER, GARLIC POWDER, PARSLEY, CITRIC ACID), ROMANO CHEESE (PASTEURIZED PART-SKIM COW'S MILK, CHEESE CULTURES, SALT, ENZYMES), CANOLA OIL WITH TBHQ, MODIFIED CORN STARCH, PARTIALLY HYDROGENATED PALM KERNEL OIL (WITH SOY LECITHIN), SEASONED BREAD CRUMBS (ENRICHED FLOUR [WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID], DEHYDRATED GARLIC, TOMATO POWDER, SALT, DEXTROSE, ONION POWDER, MALTODEXTRIN, DEHYDRATED PARSLEY, CORN SYRUP, SUGAR, CITRIC ACID, PARTIALLY HYDROGENATED SOYBEAN AND COTTONSEED OIL YEAST, SODIUM STEAROYL LACTYLATE, CALCIUM PROPIONATE [PRESERVATIVE]), DOUGH CONDITIONERS (CALCIUM SULFATE, L-CYSTEINE HYDROCHLORIDE, DEODORIZED GARLIC POWDER, TRICALCIUM PHOSPHATE, FUNGAL ENZYMES, MONO- AND DIGLYCERIDES, WHEY, ETHOXYLATED MONO- AND DIGLYCERIDES, WHEAT FLOUR), DRIED EGG YOLKS, SALT, YEAST, PARMESAN CHEESE (PART SKIM MILK, CHEESE CULTURES, SALT, ENZYMES), DRIED WHEY, SOY FLOUR, DRIED EGG WHITES, POWDERED CELLULOSE.",
+    "additives": [
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.798
+      },
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "BETA-CAROTENE",
+        "cas": "7235-40-7",
+        "score": 0.7058
+      },
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.7051
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6989
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6988
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "FUNGAL PECTINASE",
+        "cas": "977033-80-9",
+        "score": 0.6824
+      },
+      {
+        "substance": "DEXTROSE",
+        "cas": "50-99-7",
+        "score": 0.6784
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH",
+        "cas": "977186-01-8",
+        "score": 0.6441
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "L-CYSTEINE MONOHYDROCHLORIDE",
+        "cas": "52-89-1",
+        "score": 0.6343
+      },
+      {
+        "substance": "CALCIUM BROMATE",
+        "cas": "10102-75-7",
+        "score": 0.6337
+      },
+      {
+        "substance": "YEASTS",
+        "cas": "977030-39-9",
+        "score": 0.6241
+      },
+      {
+        "substance": "SODIUM STEAROYL-2-LACTYLATE",
+        "cas": "25383-99-7",
+        "score": 0.6151
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, DIACETYLTARTARIC ACID ESTERS",
+        "cas": "977051-29-8",
+        "score": 0.6113
+      },
+      {
+        "substance": "ANNATTO, EXTRACT (BIXA ORELLANA L.)",
+        "cas": "1393-63-1",
+        "score": 0.6035
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.6034
+      },
+      {
+        "substance": "PARMESAN CHEESE, REGGIANO CHEESE",
+        "cas": "977090-87-1",
+        "score": 0.591
+      },
+      {
+        "substance": "CELLULOSE TRIACETATE",
+        "cas": "9012-09-3",
+        "score": 0.5853
+      },
+      {
+        "substance": "CALCIUM PHOSPHATE, TRIBASIC",
+        "cas": "7758-87-4",
+        "score": 0.5844
+      },
+      {
+        "substance": "SHEANUT OIL",
+        "cas": "977159-94-6",
+        "score": 0.5731
+      },
+      {
+        "substance": "TOMATO LYCOPENE",
+        "cas": "502-65-8",
+        "score": 0.5727
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      },
+      {
+        "substance": "SOYBEAN OIL, HYDROGENATED",
+        "cas": "8016-70-4",
+        "score": 0.5662
+      },
+      {
+        "substance": "CALCIUM SORBATE",
+        "cas": "7492-55-9",
+        "score": 0.5554
+      },
+      {
+        "substance": "ENZYME-MODIFIED FATS",
+        "cas": "977127-78-8",
+        "score": 0.5546
+      }
+    ]
+  }
+]

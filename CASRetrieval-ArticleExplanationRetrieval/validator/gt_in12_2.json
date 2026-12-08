@@ -1,0 +1,66 @@
+{
+  "file_id": "in12_2.json",
+  "total_additives": 12,
+  "additives": [
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "CORNSTARCH, WAXY",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH, WAXY"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: PULLULANASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: PULLULANASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "RICE STARCH",
+      "ins_number": null,
+      "fda_standard_name": "RICE STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL"
+    }
+  ]
+}

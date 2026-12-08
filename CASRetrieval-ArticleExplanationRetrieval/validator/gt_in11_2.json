@@ -1,0 +1,56 @@
+{
+  "file_id": "in11_2.json",
+  "total_additives": 10,
+  "additives": [
+    {
+      "raw_text": "AUTOLYZED YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "YEAST EXTRACT AUTOLYZED"
+    },
+    {
+      "raw_text": "MALTODEXTRIN",
+      "ins_number": null,
+      "fda_standard_name": "MALTODEXTRIN"
+    },
+    {
+      "raw_text": "CORN ENDOSPERM OIL",
+      "ins_number": null,
+      "fda_standard_name": "CORN ENDOSPERM OIL"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "YELLOW 6",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6"
+    },
+    {
+      "raw_text": "SODIUM PECTINATE",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM PECTINATE"
+    },
+    {
+      "raw_text": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED"
+    },
+    {
+      "raw_text": "COCONUT OIL, REFINED",
+      "ins_number": null,
+      "fda_standard_name": "COCONUT OIL, REFINED"
+    },
+    {
+      "raw_text": "COCONUT OIL",
+      "ins_number": null,
+      "fda_standard_name": "COCONUT OIL"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "file_id": "in99_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "Caramel Color",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "Potassium Sorbate",
+      "ins_number": "202",
+      "fda_standard_name": "POTASSIUM SORBATE"
+    },
+    {
+      "raw_text": "Natural and Artificial Flavor",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "Artificial Flavor",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "Hydroxylated Soy Lecithin",
+      "ins_number": "322(ii)",
+      "fda_standard_name": "HYDROXYLATED LECITHIN"
+    },
+    {
+      "raw_text": "Red 40",
+      "ins_number": "129",
+      "fda_standard_name": "FD&C RED NO. 40"
+    }
+  ]
+}

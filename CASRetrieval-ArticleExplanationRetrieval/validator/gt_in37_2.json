@@ -1,0 +1,36 @@
+{
+  "file_id": "in37_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "DIPOTASSIUM PHOSPHATE",
+      "ins_number": "340(ii)",
+      "fda_standard_name": "DIPOTASSIUM PHOSPHATE"
+    },
+    {
+      "raw_text": "SILICON DIOXIDE",
+      "ins_number": "551",
+      "fda_standard_name": "SILICON DIOXIDE"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "SUCRALOSE",
+      "ins_number": "955",
+      "fda_standard_name": "SUCRALOSE"
+    }
+  ]
+}

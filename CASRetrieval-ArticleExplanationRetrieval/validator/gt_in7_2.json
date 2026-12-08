@@ -1,0 +1,16 @@
+{
+  "file_id": "in7_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "VITAMIN A PALMITATE",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "VITAMIN D3",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN D-3"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "text": "WHOLE GRAIN OATS*, UNSWEETENED COCONUT*, MAPLE SYRUP*, ALMONDS*, BUTTER* (MILK*), SUNFLOWER OIL*, HONEY*, PECANS*, PUMPKIN SEEDS*, SESAME SEEDS*.",
+    "additives": [
+      {
+        "substance": "SESAME (SESAMUM INDICUM L.)",
+        "cas": "977052-01-9",
+        "score": 0.6745
+      }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "file_id": "in54_2.json",
+  "total_additives": 8,
+  "additives": [
+    {
+      "raw_text": "POTASSIUM LACTATE",
+      "ins_number": "326",
+      "fda_standard_name": "POTASSIUM LACTATE"
+    },
+    {
+      "raw_text": "SODIUM PHOSPHATE",
+      "ins_number": "339",
+      "fda_standard_name": "SODIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "FLAVORING",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "SODIUM DIACETATE",
+      "ins_number": "262(ii)",
+      "fda_standard_name": "SODIUM DIACETATE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "PARSLEY (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "ONION, OIL (ALLIUM CEPA L.)",
+      "ins_number": null,
+      "fda_standard_name": "ONION, OIL (ALLIUM CEPA L.)"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    }
+  ]
+}

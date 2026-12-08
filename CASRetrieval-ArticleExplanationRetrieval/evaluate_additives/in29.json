@@ -1,0 +1,22 @@
+[
+  {
+    "text": "*CHOICE ANGUS BEEF, BACON (CURED WITH WATER, SALT, SUGAR, SODIUM PHOSPHATE, SODIUM ERYTHORBATE, FLAVORING, SODIUM NITRITE).",
+    "additives": [
+      {
+        "substance": "POTASSIUM NITRITE",
+        "cas": "7758-09-0",
+        "score": 0.6745
+      },
+      {
+        "substance": "SODIUM ERYTHORBATE",
+        "cas": "6381-77-7",
+        "score": 0.5601
+      },
+      {
+        "substance": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+        "cas": "7785-88-8",
+        "score": 0.5543
+      }
+    ]
+  }
+]

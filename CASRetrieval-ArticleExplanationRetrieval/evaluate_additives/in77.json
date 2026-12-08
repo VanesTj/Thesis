@@ -1,0 +1,27 @@
+[
+  {
+    "text": "ORGANIC APPLE PUREE CONCENTRATE, ORGANIC APPLE JUICE CONCENTRATE, ORGANIC NATURAL FLAVORS, MALIC ACID, PECTIN, COLORED WITH VEGETABLE JUICE, ORGANIC SUNFLOWER OIL, ORGANIC CARNAUBA WAX. VITAMINS & MINERALS: ASCORBIC ACID (VIT. C), FERRIC ORTHOPHOSPHATE (IRON).",
+    "additives": [
+      {
+        "substance": "FERRIC PHOSPHATE",
+        "cas": "10045-86-0",
+        "score": 0.7312
+      },
+      {
+        "substance": "PECTIN, MODIFIED",
+        "cas": "977091-87-4",
+        "score": 0.6525
+      },
+      {
+        "substance": "MALIC ACID",
+        "cas": "617-48-1",
+        "score": 0.637
+      },
+      {
+        "substance": "VEGETABLE JUICE",
+        "cas": "977010-58-4",
+        "score": 0.6263
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "file_id": "in98_2.json",
+  "total_additives": 20,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "REDUCED IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "MODIFIED FOOD STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "ANNATTO [FOR COLOR]",
+      "ins_number": "160b",
+      "fda_standard_name": "ANNATTO, EXTRACT (BIXA ORELLANA L.)"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "NATURAL AND ARTIFICIAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "BETA CAROTENE [FOR COLOR]",
+      "ins_number": "160a",
+      "fda_standard_name": "BETA-CAROTENE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "TBHQ",
+      "ins_number": "319",
+      "fda_standard_name": "TERT-BUTYLHYDROQUINONE"
+    },
+    {
+      "raw_text": "SODIUM STEAROYL LACTYLATE",
+      "ins_number": "481(i)",
+      "fda_standard_name": "SODIUM STEAROYL-2-LACTYLATE"
+    },
+    {
+      "raw_text": "CALCIUM PROPIONATE",
+      "ins_number": "282",
+      "fda_standard_name": "CALCIUM PROPIONATE"
+    },
+    {
+      "raw_text": "CALCIUM SULFATE",
+      "ins_number": "516",
+      "fda_standard_name": "CALCIUM SULFATE"
+    },
+    {
+      "raw_text": "L-CYSTEINE HYDROCHLORIDE",
+      "ins_number": "920",
+      "fda_standard_name": "L-CYSTEINE MONOHYDROCHLORIDE"
+    },
+    {
+      "raw_text": "TRICALCIUM PHOSPHATE",
+      "ins_number": "341(iii)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "ETHOXYLATED MONO- AND DIGLYCERIDES",
+      "ins_number": "488",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ETHOXYLATED"
+    },
+    {
+      "raw_text": "POWDERED CELLULOSE",
+      "ins_number": "460(ii)",
+      "fda_standard_name": null
+    }
+  ]
+}

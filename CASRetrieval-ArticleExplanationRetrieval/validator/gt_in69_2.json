@@ -1,0 +1,36 @@
+{
+  "file_id": "in69_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "PECTIN, MODIFIED",
+      "ins_number": null,
+      "fda_standard_name": "PECTIN, MODIFIED"
+    },
+    {
+      "raw_text": "WHEY PROTEIN CONCENTRATE",
+      "ins_number": null,
+      "fda_standard_name": "WHEY PROTEIN CONCENTRATE"
+    },
+    {
+      "raw_text": "CAROB BEAN GUM",
+      "ins_number": "410",
+      "fda_standard_name": "LOCUST (CAROB) BEAN GUM"
+    },
+    {
+      "raw_text": "COCONUT OIL",
+      "ins_number": null,
+      "fda_standard_name": "COCONUT OIL"
+    },
+    {
+      "raw_text": "SHEANUT OIL",
+      "ins_number": null,
+      "fda_standard_name": "SHEANUT OIL"
+    }
+  ]
+}

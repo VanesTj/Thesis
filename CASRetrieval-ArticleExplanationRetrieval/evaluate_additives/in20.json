@@ -1,0 +1,77 @@
+[
+  {
+    "text": "PROTEIN BLEND (MILK PROTEIN ISOLATE, WHEY PROTEIN CONCENTRATE, WHEY PROTEIN ISOLATE), YOGURT FLAVORED COATING [MALTITOL, FRACTIONATED PALM KERNEL OIL, CALCIUM CASEINATE, MILK PROTEIN CONCENTRATE, NONFAT MILK, YOGURT POWDER (NONFAT MILK AND LACTIC ACID), SOY LECITHIN, NATURAL FLAVOR], MALTITOL SYRUP, HYDROLYZED GELATIN, GLYCERINE, SOY PROTEIN CRISPS (SOY PROTEIN ISOLATE, TAPIOCA STARCH, SALT), WATER, SOY PROTEIN ISOLATE, SPRINKLES (SUGAR, CORNSTARCH, CONFECTIONER'S GLAZE, YELLOW 5, RED 3, CARNAUBA WAX, BLUE 1, RED 40, YELLOW 6, BLUE 2), ICING SUGAR (SUGAR, CORNSTARCH), CANOLA OIL (WITH TOCOPHEROLS ADDED TO PROTECT FLAVOR), NATURAL FLAVORS, MALTITOL, FRACTIONATED PALM KERNEL AND PALM OIL, SALT, SOY LECITHIN, SUCRALOSE.",
+    "additives": [
+      {
+        "substance": "WHEY PROTEIN CONCENTRATE",
+        "cas": "977102-05-8",
+        "score": 0.762
+      },
+      {
+        "substance": "TAPIOCA STARCH",
+        "cas": "977002-81-5",
+        "score": 0.7207
+      },
+      {
+        "substance": "CALCIUM CASEINATE",
+        "cas": "9005-43-0",
+        "score": 0.7162
+      },
+      {
+        "substance": "MALTOL",
+        "cas": "118-71-8",
+        "score": 0.6674
+      },
+      {
+        "substance": "CARNAUBA WAX (COPERNICIA CERIFERA (ARRUDA) MART.)",
+        "cas": "8015-86-9",
+        "score": 0.6546
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CORNSTARCH",
+        "cas": "977050-51-3",
+        "score": 0.6328
+      },
+      {
+        "substance": "SUCCISTEARIN",
+        "cas": "27216-62-2",
+        "score": 0.6089
+      },
+      {
+        "substance": "SOY PROTEIN, ISOLATE",
+        "cas": "977076-84-8",
+        "score": 0.6073
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+        "cas": "977043-59-6",
+        "score": 0.6016
+      },
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.5968
+      },
+      {
+        "substance": "SUCCINYLATED GELATIN",
+        "cas": "68915-24-2",
+        "score": 0.5894
+      },
+      {
+        "substance": "SOY PROTEIN CONCENTRATE, ENZYME ACTIVATED",
+        "cas": "977187-36-2",
+        "score": 0.5798
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.5633
+      }
+    ]
+  }
+]

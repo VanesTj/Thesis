@@ -1,0 +1,37 @@
+[
+  {
+    "text": "YOGURT (SKIM MILK, CANE SUGAR, STRAWBERRY PUREE, STRAWBERRIES, CREAM, MILK PROTEIN CONCENTRATE, PECTIN, BEET JUICE CONCENTRATE COLOR, GUAR GUM, NATURAL FLAVOR, CAROB BEAN GUM, LIVE AND ACTIVE CULTURES [S. THERMOPHILUS, L. BULGARICUS, L. DELBRUECKII SUBSP. LACTIS, B. LACTIS, L. ACIDOPHILUS]), GRANOLA CLUSTERS (GRANOLA [OATS, HONEY, CANOLA OIL], COCONUT OIL, CANE SUGAR, SALT, SPICE).",
+    "additives": [
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.7351
+      },
+      {
+        "substance": "PECTIN, MODIFIED",
+        "cas": "977091-87-4",
+        "score": 0.6525
+      },
+      {
+        "substance": "WHEY PROTEIN CONCENTRATE",
+        "cas": "977102-05-8",
+        "score": 0.6122
+      },
+      {
+        "substance": "LOCUST (CAROB) BEAN GUM",
+        "cas": "9000-40-2",
+        "score": 0.611
+      },
+      {
+        "substance": "COCONUT OIL",
+        "cas": "8001-31-8",
+        "score": 0.5858
+      },
+      {
+        "substance": "SHEANUT OIL",
+        "cas": "977159-94-6",
+        "score": 0.569
+      }
+    ]
+  }
+]

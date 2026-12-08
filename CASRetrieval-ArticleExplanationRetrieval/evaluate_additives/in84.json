@@ -1,0 +1,17 @@
+[
+  {
+    "text": "DATES, ALMONDS, SEMISWEET CHOCOLATE CHIPS* (UNSWEETENED CHOCOLATE, SUGAR, COCOA BUTTER, VANILLA EXTRACT).",
+    "additives": [
+      {
+        "substance": "VANILLA, EXTRACT (VANILLA SPP.)",
+        "cas": "8024-06-4",
+        "score": 0.6904
+      },
+      {
+        "substance": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+        "cas": "85665-33-4",
+        "score": 0.6272
+      }
+    ]
+  }
+]

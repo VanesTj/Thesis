@@ -1,0 +1,46 @@
+{
+  "file_id": "in108_2.json",
+  "total_additives": 8,
+  "additives": [
+    {
+      "raw_text": "AUTOLYZED YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "YEAST EXTRACT AUTOLYZED"
+    },
+    {
+      "raw_text": "SOY PROTEIN CONCENTRATE, ENZYME ACTIVATED",
+      "ins_number": null,
+      "fda_standard_name": "SOY PROTEIN CONCENTRATE, ENZYME ACTIVATED"
+    },
+    {
+      "raw_text": "DEXTROSE",
+      "ins_number": null,
+      "fda_standard_name": "DEXTROSE"
+    },
+    {
+      "raw_text": "POTASSIUM NITRITE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM NITRITE"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 6",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 6"
+    },
+    {
+      "raw_text": "SODIUM ERYTHORBATE",
+      "ins_number": "316",
+      "fda_standard_name": "SODIUM ERYTHORBATE"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    }
+  ]
+}

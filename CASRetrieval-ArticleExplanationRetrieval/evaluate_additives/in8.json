@@ -1,0 +1,17 @@
+[
+  {
+    "text": "APPLES, HIGH FRUCTOSE CORN SYRUP, WATER, ASCORBIC ACID (VITAMIN C).",
+    "additives": [
+      {
+        "substance": "ASCORBIC ACID",
+        "cas": "50-81-7",
+        "score": 0.6186
+      },
+      {
+        "substance": "HIGH FRUCTOSE CORN SYRUP",
+        "cas": "977042-84-4",
+        "score": 0.5918
+      }
+    ]
+  }
+]

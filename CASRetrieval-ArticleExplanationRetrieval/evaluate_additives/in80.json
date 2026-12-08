@@ -1,0 +1,52 @@
+[
+  {
+    "text": "WATER, PARBOILED LONG GRAIN RICE, WILD RICE, CANOLA AND/OR SUNFLOWER OIL, MALTODEXTRIN, SUGAR, VEGETABLES (ONIONS*, PARSLEY*, CELERY*, TOMATO*, CARROTS*), SALT, GARLIC POWDER, HYDROLYZED VEGETABLE PROTEIN (HYDROLYZED CORN GLUTEN, PARTIALLY HYDROGENATED COTTONSEED AND SOY OIL), CHICKEN BROTH*, ONION POWDER, AUTOLYZED YEAST, YEAST EXTRACT, SMOKE FLAVOR (TORTULA YEAST, MALTODEXTRIN, GRILL FLAVOR, MODIFIED FOOD STARCH, CORN SYRUP SOLIDS, TRICALCIUM PHOSPHATE), SPICES.",
+    "additives": [
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.7797
+      },
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "YEAST EXTRACT AUTOLYZED",
+        "cas": "977082-78-2",
+        "score": 0.7161
+      },
+      {
+        "substance": "BAKERS YEAST EXTRACT",
+        "cas": "8013-01-2",
+        "score": 0.6883
+      },
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.6616
+      },
+      {
+        "substance": "CALCIUM PHOSPHATE, TRIBASIC",
+        "cas": "7758-87-4",
+        "score": 0.5949
+      },
+      {
+        "substance": "MALTOL",
+        "cas": "118-71-8",
+        "score": 0.5881
+      },
+      {
+        "substance": "SOYBEAN OIL, HYDROGENATED",
+        "cas": "8016-70-4",
+        "score": 0.5719
+      },
+      {
+        "substance": "RICE STARCH",
+        "cas": "977000-08-0",
+        "score": 0.5703
+      }
+    ]
+  }
+]

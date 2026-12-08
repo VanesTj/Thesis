@@ -1,0 +1,27 @@
+[
+  {
+    "text": "TOMATOES (FRESH VINE-RIPENED CALIFORNIA TOMATOES, CALCIUM CHLORIDE, CITRIC ACID) TOMATOES GROUND IN PUREE (TOMATOES, TOMATO PUREE, AND CITRIC ACID), WATER, GREEN ONIONS, CILANTRO, CHILE JALAPENO PEPPERS, SALT, FRESH GARLIC, CITRIC ACID, SODIUM BENZOATE.",
+    "additives": [
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "SODIUM BENZOATE",
+        "cas": "532-32-1",
+        "score": 0.6446
+      },
+      {
+        "substance": "CALCIUM CHLORIDE",
+        "cas": "10035-04-8",
+        "score": 0.6284
+      },
+      {
+        "substance": "TOMATO LYCOPENE",
+        "cas": "502-65-8",
+        "score": 0.5882
+      }
+    ]
+  }
+]

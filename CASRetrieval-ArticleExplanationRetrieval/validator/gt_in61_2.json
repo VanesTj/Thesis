@@ -1,0 +1,21 @@
+{
+  "file_id": "in61_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED"
+    },
+    {
+      "raw_text": "CALCIUM DISODIUM EDTA",
+      "ins_number": "385",
+      "fda_standard_name": "EDTA, CALCIUM DISODIUM"
+    },
+    {
+      "raw_text": "LIME, JUICE",
+      "ins_number": null,
+      "fda_standard_name": "LIME, JUICE"
+    }
+  ]
+}

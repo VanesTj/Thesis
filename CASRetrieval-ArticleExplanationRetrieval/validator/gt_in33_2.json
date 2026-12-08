@@ -1,0 +1,216 @@
+{
+  "file_id": "in33_2.json",
+  "total_additives": 42,
+  "additives": [
+    {
+      "raw_text": "POTASSIUM SORBATE",
+      "ins_number": "202",
+      "fda_standard_name": "POTASSIUM SORBATE"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ETHOXYLATED"
+    },
+    {
+      "raw_text": "CALCIUM SORBATE",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM SORBATE"
+    },
+    {
+      "raw_text": "SODIUM ALGINATE",
+      "ins_number": "401",
+      "fda_standard_name": "ALGINATE, SODIUM"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, DIACETYLTARTARIC ACID ESTERS",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, DIACETYLTARTARIC ACID ESTERS"
+    },
+    {
+      "raw_text": "THIAMIN MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, ACETYLTARTARIC ACID ESTERS AND SODIUM AND CALCIUM SALTS",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ACETYLTARTARIC ACID ESTERS AND SODIUM AND CALCIUM SALTS"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, SODIUM SULFOACETATE DERIVATIVES",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, SODIUM SULFOACETATE DERIVATIVES"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, ACETIC ACID ESTERS AND SODIUM AND CALCIUM SALTS",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ACETIC ACID ESTERS AND SODIUM AND CALCIUM SALTS"
+    },
+    {
+      "raw_text": "MONO-, DI-, AND TRIGLYCERIDES",
+      "ins_number": null,
+      "fda_standard_name": "MONO-, DI-, AND TRIGLYCERIDES"
+    },
+    {
+      "raw_text": "MONO AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, LACTIC ACID ESTERS AND SODIUM AND CALCIUM SALTS",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, LACTIC ACID ESTERS AND SODIUM AND CALCIUM SALTS"
+    },
+    {
+      "raw_text": "ALGINATE, SODIUM CALCIUM",
+      "ins_number": null,
+      "fda_standard_name": "ALGINATE, SODIUM CALCIUM"
+    },
+    {
+      "raw_text": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+      "ins_number": null,
+      "fda_standard_name": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS"
+    },
+    {
+      "raw_text": "CORNSTARCH, WAXY",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH, WAXY"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, CITRIC ACID ESTERS AND SODIUM AND CALCIUM SALTS",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, CITRIC ACID ESTERS AND SODIUM AND CALCIUM SALTS"
+    },
+    {
+      "raw_text": "COCOA WITH DIOCTYL SODIUM SULFOSUCCINATE",
+      "ins_number": null,
+      "fda_standard_name": "COCOA WITH DIOCTYL SODIUM SULFOSUCCINATE"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "SODIUM SORBATE",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM SORBATE"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "COCOA EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "COCOA EXTRACT"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "ALGINATE, AMMONIUM",
+      "ins_number": null,
+      "fda_standard_name": "ALGINATE, AMMONIUM"
+    },
+    {
+      "raw_text": "HIGH FRUCTOSE CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "HIGH FRUCTOSE CORN SYRUP"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: PULLULANASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: PULLULANASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "ALGINATE, POTASSIUM",
+      "ins_number": null,
+      "fda_standard_name": "ALGINATE, POTASSIUM"
+    },
+    {
+      "raw_text": "RICE STARCH",
+      "ins_number": null,
+      "fda_standard_name": "RICE STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE"
+    },
+    {
+      "raw_text": "ALGINATE, CALCIUM",
+      "ins_number": null,
+      "fda_standard_name": "ALGINATE, CALCIUM"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    },
+    {
+      "raw_text": "GLYCERYL-LACTO ESTERS OF FATTY ACIDS",
+      "ins_number": null,
+      "fda_standard_name": "GLYCERYL-LACTO ESTERS OF FATTY ACIDS"
+    },
+    {
+      "raw_text": "SUCCINYLATED MONOGLYCERIDES",
+      "ins_number": null,
+      "fda_standard_name": "SUCCINYLATED MONOGLYCERIDES"
+    }
+  ]
+}

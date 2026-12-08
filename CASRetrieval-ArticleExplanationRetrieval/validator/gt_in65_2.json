@@ -1,0 +1,26 @@
+{
+  "file_id": "in65_2.json",
+  "total_additives": 4,
+  "additives": [
+    {
+      "raw_text": "LACTIC ACID",
+      "ins_number": "270",
+      "fda_standard_name": "LACTIC ACID"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "BAKERS YEAST EXTRACT"
+    }
+  ]
+}

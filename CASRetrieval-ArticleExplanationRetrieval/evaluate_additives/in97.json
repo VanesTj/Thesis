@@ -1,0 +1,32 @@
+[
+  {
+    "text": "CHAMOMILF FLOWERS, ORANGE LEAVES, ROSEHIPS, LEMON GRASS, LICORICE ROOT, DRIED PINEAPPLE PIECES, NATURAL FLAVOR, SUNFLOWER LECITHIN.",
+    "additives": [
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6414
+      },
+      {
+        "substance": "LEMON GRASS, OIL (CYMBOPOGON CITRATUS DC. AND CYMBOPOGON FLEXUOSUSSTAPF)",
+        "cas": "8007-02-1",
+        "score": 0.6162
+      },
+      {
+        "substance": "CHAMOMILE FLOWER (MATRICARIA CHAMOMILLA L.)",
+        "cas": "977001-96-9",
+        "score": 0.6126
+      },
+      {
+        "substance": "ORANGE LEAF, ABSOLUTE (CITRUS AURANTIUM L.)",
+        "cas": "977091-84-1",
+        "score": 0.5965
+      },
+      {
+        "substance": "LICORICE (GLYCYRRHIZA SPP.)",
+        "cas": "977004-31-1",
+        "score": 0.5906
+      }
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "file_id": "in50_2.json",
+  "total_additives": 9,
+  "additives": [
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "DIPOTASSIUM PHOSPHATE",
+      "ins_number": "340(ii)",
+      "fda_standard_name": "DIPOTASSIUM PHOSPHATE"
+    },
+    {
+      "raw_text": "CARRAGEENAN",
+      "ins_number": "407",
+      "fda_standard_name": "CARRAGEENAN"
+    },
+    {
+      "raw_text": "VITAMIN D3",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN D-3"
+    },
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "SODIUM ACID PYROPHOSPHATE",
+      "ins_number": "450(i)",
+      "fda_standard_name": "SODIUM ACID PYROPHOSPHATE"
+    },
+    {
+      "raw_text": "BAKING SODA",
+      "ins_number": "500(ii)",
+      "fda_standard_name": "SODIUM BICARBONATE"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "MONOCALCIUM PHOSPHATE",
+      "ins_number": "341(i)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, MONOBASIC"
+    }
+  ]
+}

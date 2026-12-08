@@ -1,0 +1,47 @@
+[
+  {
+    "text": "NATURALLY BREWED SOY SAUCE (WATER, WHEAT, SOYBEANS, SALT, ALCOHOL, VINEGAR, LACTIC ACID), CANE SYRUP*, SHERRY WINE, WATER, CRUSHED GARLIC (GARLIC, CITRIC ACID), RED CHILI GARLIC (RED CHILI PEPPERS, DISTILLED VINEGAR, GARLIC, SALT), SESAME OIL, RICE VINEGAR, CORN STARCH, GINGER, ONION*, GARLIC*, YEAST EXTRACT.",
+    "additives": [
+      {
+        "substance": "BAKERS YEAST EXTRACT",
+        "cas": "8013-01-2",
+        "score": 0.687
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.6503
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.6034
+      },
+      {
+        "substance": "GARLIC",
+        "cas": "977001-81-2",
+        "score": 0.5872
+      },
+      {
+        "substance": "FERROUS L-LACTATE",
+        "cas": "85993-25-5",
+        "score": 0.5796
+      },
+      {
+        "substance": "PEANUT OIL",
+        "cas": "8002-03-7",
+        "score": 0.5767
+      },
+      {
+        "substance": "GINGER (ZINGIBER OFFICINALE ROSC.)",
+        "cas": "977001-38-9",
+        "score": 0.5715
+      },
+      {
+        "substance": "ONION, OIL (ALLIUM CEPA L.)",
+        "cas": "8002-72-0",
+        "score": 0.5509
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "file_id": "in107_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "CARAMEL COLORING",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "POTASSIUM METABISULFITE",
+      "ins_number": "224",
+      "fda_standard_name": "POTASSIUM METABISULFITE"
+    },
+    {
+      "raw_text": "MODIFIED CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "text": "DEGERMED YELLOW CORN MEAL, SUGAR, SALT, MALT EXTRACT. VITAMINS AND MINERALS: VITAMIN C (SODIUM ASCORBATE, ASCORBIC ACID), IRON (FERROUS FUMARATE), VITAMIN A (PALMITATE), NIACINAMIDE, VITAMIN B2 (RIBOFLAVIN), VITAMIN B1 (THIAMINE MONONITRATE), VITAMIN B6 (PYRIDOXINE HYDROCHLORIDE), VITAMIN D (CHOLECALCIFEROL), VITAMIN B12 (CYANOCOBALAMIN), FOLIC ACID.",
+    "additives": [
+      {
+        "substance": "VITAMIN B-12",
+        "cas": "68-19-9",
+        "score": 0.7407
+      },
+      {
+        "substance": "FERROUS FUMARATE",
+        "cas": "141-01-5",
+        "score": 0.7171
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.7164
+      },
+      {
+        "substance": "VITAMIN D-3",
+        "cas": "67-97-0",
+        "score": 0.6949
+      },
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.694
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6908
+      },
+      {
+        "substance": "PYRIDOXINE HYDROCHLORIDE",
+        "cas": "58-56-0",
+        "score": 0.6538
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6453
+      },
+      {
+        "substance": "ASCORBYL STEARATE",
+        "cas": "25395-66-8",
+        "score": 0.6109
+      },
+      {
+        "substance": "NIACINAMIDE",
+        "cas": "98-92-0",
+        "score": 0.6002
+      }
+    ]
+  }
+]

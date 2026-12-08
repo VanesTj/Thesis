@@ -1,0 +1,186 @@
+{
+  "file_id": "in52_2.json",
+  "total_additives": 36,
+  "additives": [
+    {
+      "raw_text": "MANNITOL",
+      "ins_number": "421",
+      "fda_standard_name": "MANNITOL"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 5, ALUMINUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 5, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "MALIC ACID",
+      "ins_number": "296",
+      "fda_standard_name": "MALIC ACID"
+    },
+    {
+      "raw_text": "YELLOW 6 LAKE",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "SORBITOL",
+      "ins_number": "420(i)",
+      "fda_standard_name": "D-SORBITOL"
+    },
+    {
+      "raw_text": "CITRIC AND FATTY ACID ESTERS OF GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "CITRIC AND FATTY ACID ESTERS OF GLYCEROL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ISOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  ACETYLATED DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  ACETYLATED DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "SUCCISTEARIN",
+      "ins_number": null,
+      "fda_standard_name": "SUCCISTEARIN"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 6, CALCIUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 6, CALCIUM LAKE"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "GLYCEROL",
+      "ins_number": "422",
+      "fda_standard_name": "GLYCERIN"
+    },
+    {
+      "raw_text": "FD&C BLUE NO. 1, ALUMINUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C BLUE NO. 1, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "GLYCERYL PALMITOSTEARATE",
+      "ins_number": null,
+      "fda_standard_name": "GLYCERYL PALMITOSTEARATE"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  DISTARCH GLYCEROL"
+    },
+    {
+      "raw_text": "L-MENTHONE 1,2-GLYCEROL KETAL",
+      "ins_number": null,
+      "fda_standard_name": "L-MENTHONE 1,2-GLYCEROL KETAL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: BETA-AMYLASE SODIUM STARCH OCTENYLSUCCINATE"
+    },
+    {
+      "raw_text": "FD&C YELLOW NO. 5, CALCIUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C YELLOW NO. 5, CALCIUM LAKE"
+    },
+    {
+      "raw_text": "FD&C BLUE NO. 2, ALUMINUM LAKE",
+      "ins_number": null,
+      "fda_standard_name": "FD&C BLUE NO. 2, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  HYDROXYPROPYL STARCH"
+    },
+    {
+      "raw_text": "GLYCEROL TRIBUTYRATE",
+      "ins_number": null,
+      "fda_standard_name": "GLYCEROL TRIBUTYRATE"
+    },
+    {
+      "raw_text": "3-OXOHEXANOIC ACID DIGLYCERIDE",
+      "ins_number": null,
+      "fda_standard_name": "3-OXOHEXANOIC ACID DIGLYCERIDE"
+    },
+    {
+      "raw_text": "L-MALIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "L-MALIC ACID"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED: ACETYLATED DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "GLYCERIN, SYNTHETIC",
+      "ins_number": null,
+      "fda_standard_name": "GLYCERIN, SYNTHETIC"
+    },
+    {
+      "raw_text": "3-OXOOCTANOIC ACID GLYCERIDE",
+      "ins_number": null,
+      "fda_standard_name": "3-OXOOCTANOIC ACID GLYCERIDE"
+    },
+    {
+      "raw_text": "MENTHONE 1,2-GLYCEROL KETAL",
+      "ins_number": null,
+      "fda_standard_name": "MENTHONE 1,2-GLYCEROL KETAL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "GLYCERYL 5-HYDROXYDECANOATE",
+      "ins_number": null,
+      "fda_standard_name": "GLYCERYL 5-HYDROXYDECANOATE"
+    },
+    {
+      "raw_text": "GLYCERYL 5-HYDROXYDODECANOATE",
+      "ins_number": null,
+      "fda_standard_name": "GLYCERYL 5-HYDROXYDODECANOATE"
+    },
+    {
+      "raw_text": "3-OXODECANOIC ACID GLYCERIDE",
+      "ins_number": null,
+      "fda_standard_name": "3-OXODECANOIC ACID GLYCERIDE"
+    }
+  ]
+}

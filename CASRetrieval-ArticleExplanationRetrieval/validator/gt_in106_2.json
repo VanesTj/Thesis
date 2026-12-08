@@ -1,0 +1,76 @@
+{
+  "file_id": "in106_2.json",
+  "total_additives": 14,
+  "additives": [
+    {
+      "raw_text": "CINNAMON (CINNAMOMUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "CINNAMON (CINNAMOMUM SPP.)"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "DEXTROSE",
+      "ins_number": null,
+      "fda_standard_name": "DEXTROSE"
+    },
+    {
+      "raw_text": "VANILLIN 1,2-BUTYLENE GLYCOL ACETAL",
+      "ins_number": null,
+      "fda_standard_name": "VANILLIN 1,2-BUTYLENE GLYCOL ACETAL"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "APPLE ESSENCE, NATURAL",
+      "ins_number": null,
+      "fda_standard_name": "APPLE ESSENCE, NATURAL"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED"
+    },
+    {
+      "raw_text": "LACTALBUMIN PHOSPHATE",
+      "ins_number": null,
+      "fda_standard_name": "LACTALBUMIN PHOSPHATE"
+    },
+    {
+      "raw_text": "HIGH FRUCTOSE CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "HIGH FRUCTOSE CORN SYRUP"
+    },
+    {
+      "raw_text": "COCONUT OIL, REFINED",
+      "ins_number": null,
+      "fda_standard_name": "COCONUT OIL, REFINED"
+    }
+  ]
+}

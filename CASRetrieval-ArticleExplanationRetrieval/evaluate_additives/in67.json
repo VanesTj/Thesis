@@ -1,0 +1,42 @@
+[
+  {
+    "text": "CRUST (WHEAT FLOUR, WATER, WHOLE WHEAT FLOUR, MULTI-GRAIN FLOUR BLEND [WHOLE WHITE WHEAT FLOUR, GOLDEN FLAXSEED MEAL, WHOLE OAT FLOUR, RYE MEAL], YEAST, HONEY, OLIVE OIL, MOLASSES, SUGAR, VITAL WHEAT GLUTEN, SALT), LOW MOISTURE WHOLE MILK MOZZARELLA CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), SAUCE (WATER, TOMATO PASTE SALT, SUGAR, SPICES, ONION POWDER, GARLIC POWDER), WHITE CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURE, SALT, ENZYMES), PARMESAN CHEESE (MADE FROM PASTEURIZED COW'S MILK, CHEESE CULTURES, SALT, RENNET, POTATO STARCH & CORN STARCH [ANTI-CAKING AGENTS]), ROMANO CHEESE (MADE FROM PASTEURIZED COW'S MILK, CHEESE CULTURES, SALT, RENNET, POTATO STARCH & CORN STARCH [ANTI-CAKING AGENTS]).",
+    "additives": [
+      {
+        "substance": "WHEAT GLUTEN",
+        "cas": "8002-80-0",
+        "score": 0.663
+      },
+      {
+        "substance": "RENNET",
+        "cas": "9042-08-4",
+        "score": 0.6503
+      },
+      {
+        "substance": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+        "cas": "977001-99-2",
+        "score": 0.6327
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.6272
+      },
+      {
+        "substance": "YEASTS",
+        "cas": "977030-39-9",
+        "score": 0.6241
+      },
+      {
+        "substance": "POTATO STARCH",
+        "cas": "977000-07-9",
+        "score": 0.6019
+      },
+      {
+        "substance": "PARMESAN CHEESE, REGGIANO CHEESE",
+        "cas": "977090-87-1",
+        "score": 0.5671
+      }
+    ]
+  }
+]
