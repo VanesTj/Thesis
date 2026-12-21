@@ -69,8 +69,12 @@ The explanation is generated using the Technical Effect description rather than 
 
 If relevant articles or supporting substance information cannot be retrieved from the major data sources, the system uses the available Technical Effect information as the fallback, provided that no applicable toxicological flag with supporting articles is available.
 
+
 ## Retrieval Decision Flow
 
+The following flow describes the decision-making process for substance identification, evidence retrieval, and explanation generation.
+
+```mermaid
 flowchart TD
     A["Input: List of Ingredients"] --> B["CAS Identification"]
     B --> C{"Similarity Score >= 0.55?"}
@@ -101,9 +105,10 @@ flowchart TD
     M --> O
     N --> O
     U --> O
+```
 
+*Note: A CAS candidate with a similarity score below 0.55 is not accepted as an identified substance. Therefore, no substance-specific Technical Effect or toxicological explanation is assigned based on that candidate.
 
-*Note: The flow above describes the main decision branches. A CAS match below the threshold is not treated as a confirmed substance identification and should not be assigned an unsupported Technical Effect.*
 
 ## Key Components
 
