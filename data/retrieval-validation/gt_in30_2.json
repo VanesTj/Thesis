@@ -1,0 +1,61 @@
+{
+  "file_id": "in30_2.json",
+  "total_additives": 11,
+  "additives": [
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "FD&C YELLOW #5",
+      "ins_number": "102",
+      "fda_standard_name": "FD&C YELLOW NO. 5"
+    },
+    {
+      "raw_text": "YELLOW #6",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6"
+    },
+    {
+      "raw_text": "RED #40",
+      "ins_number": "129",
+      "fda_standard_name": "FD&C RED NO. 40"
+    },
+    {
+      "raw_text": "RED #3",
+      "ins_number": "127",
+      "fda_standard_name": "FD&C RED NO. 3"
+    },
+    {
+      "raw_text": "BLUE #1",
+      "ins_number": "133",
+      "fda_standard_name": "FD&C BLUE NO. 1"
+    },
+    {
+      "raw_text": "BLUE #2",
+      "ins_number": "132",
+      "fda_standard_name": "FD&C BLUE NO. 2"
+    },
+    {
+      "raw_text": "HYDROXYLATED LECITHIN",
+      "ins_number": null,
+      "fda_standard_name": "HYDROXYLATED LECITHIN"
+    },
+    {
+      "raw_text": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+      "ins_number": null,
+      "fda_standard_name": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  SUCCINYL DISTARCH GLYCEROL"
+    }
+  ]
+}

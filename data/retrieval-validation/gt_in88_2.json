@@ -1,0 +1,16 @@
+{
+  "file_id": "in88_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "VANILLIN (ARTIFICIAL FLAVOR)",
+      "ins_number": null,
+      "fda_standard_name": "VANILLIN"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "file_id": "in4_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "POTATO STARCH",
+      "ins_number": null,
+      "fda_standard_name": "POTATO STARCH"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "GUM ARABIC",
+      "ins_number": "414",
+      "fda_standard_name": "ACACIA, GUM (ACACIA SENEGAL (L.) WILLD.)"
+    },
+    {
+      "raw_text": "PARSLEY (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+      "ins_number": null,
+      "fda_standard_name": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE"
+    },
+    {
+      "raw_text": "CORNSTARCH, WAXY",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH, WAXY"
+    },
+    {
+      "raw_text": "ROSEMARY (ROSEMARINUS OFFICINALIS L.)",
+      "ins_number": null,
+      "fda_standard_name": "ROSEMARY (ROSEMARINUS OFFICINALIS L.)"
+    },
+    {
+      "raw_text": "PEPPER, BLACK (PIPER NIGRUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "PEPPER, BLACK (PIPER NIGRUM L.)"
+    },
+    {
+      "raw_text": "PARSLEY, OIL (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY, OIL (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "ROSEMARY, EXTRACT (ROSMARINUS OFFICINALIS L.)",
+      "ins_number": null,
+      "fda_standard_name": "ROSEMARY, EXTRACT (ROSMARINUS OFFICINALIS L.)"
+    }
+  ]
+}

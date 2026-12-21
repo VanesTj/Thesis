@@ -1,0 +1,101 @@
+{
+  "file_id": "in91_2.json",
+  "total_additives": 19,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "HYDROLYZED CORN & SOY PROTEIN",
+      "ins_number": null,
+      "fda_standard_name": "PROTEIN, VEGETABLE, HYDROLYZED"
+    },
+    {
+      "raw_text": "MONOSODIUM GLUTAMATE",
+      "ins_number": "621",
+      "fda_standard_name": "MONOSODIUM GLUTAMATE"
+    },
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "DISODIUM INOSINATE",
+      "ins_number": "631",
+      "fda_standard_name": "DISODIUM INOSINATE"
+    },
+    {
+      "raw_text": "DISODIUM GUANYLATE",
+      "ins_number": "627",
+      "fda_standard_name": "DISODIUM GUANYLATE"
+    },
+    {
+      "raw_text": "CARAMEL (COLOR)",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "TURMERIC (COLOR)",
+      "ins_number": "100",
+      "fda_standard_name": "TURMERIC (CURCUMA LONGA L.)"
+    },
+    {
+      "raw_text": "CALCIUM PROPIONATE",
+      "ins_number": "282",
+      "fda_standard_name": "CALCIUM PROPIONATE"
+    },
+    {
+      "raw_text": "PARSLEY (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "YEASTS",
+      "ins_number": null,
+      "fda_standard_name": "YEASTS"
+    },
+    {
+      "raw_text": "SOYBEAN OIL, HYDROGENATED",
+      "ins_number": null,
+      "fda_standard_name": "SOYBEAN OIL, HYDROGENATED"
+    },
+    {
+      "raw_text": "CALCIUM SORBATE",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM SORBATE"
+    }
+  ]
+}

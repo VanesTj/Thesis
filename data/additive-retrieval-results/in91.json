@@ -1,0 +1,77 @@
+[
+  {
+    "text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), HIGH FRUCTOSE CORN SYRUP ONIONS*, SALT, PARTIALLY HYDROGENATED SOYBEAN AND COTTONSEED OIL, TURKEY BROTH, HYDROLYZED CORN & SOY PROTEIN, YEAST, CELERY, CHICKEN FAT, WHEY FROM MILK), MONOSODIUM GLUTAMATE, NATURAL FLAVOR, SOY LECITHIN, PARSLEY*, SPICES. SUGAR, DISODIUM INOSINATE AND DISODIUM GUANYLATE, CARAMEL (COLOR), TORULA YEAST, TURMERIC (COLOR), CALCIUM PROPIONATE (PRESERVATIVE).",
+    "additives": [
+      {
+        "substance": "CARAMEL",
+        "cas": "8028-89-5",
+        "score": 0.7143
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6988
+      },
+      {
+        "substance": "TURMERIC (CURCUMA LONGA L.)",
+        "cas": "977052-44-0",
+        "score": 0.6883
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.6616
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "DISODIUM GUANYLATE",
+        "cas": "5550-12-9",
+        "score": 0.6383
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "YEASTS",
+        "cas": "977030-39-9",
+        "score": 0.6241
+      },
+      {
+        "substance": "SOYBEAN OIL, HYDROGENATED",
+        "cas": "8016-70-4",
+        "score": 0.621
+      },
+      {
+        "substance": "MONOSODIUM GLUTAMATE",
+        "cas": "142-47-2",
+        "score": 0.6019
+      },
+      {
+        "substance": "IRON, ELEMENTAL",
+        "cas": "7439-89-6",
+        "score": 0.5973
+      },
+      {
+        "substance": "CALCIUM SORBATE",
+        "cas": "7492-55-9",
+        "score": 0.5701
+      }
+    ]
+  }
+]

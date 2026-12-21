@@ -1,0 +1,27 @@
+[
+  {
+    "text": "Fresh Pork, Water, Contains less than 2% of: Salt, Spice and Spice Extractives, Sugar, Monosodium Glutamate, BHA, Citric Acid, Propyl Gallate.",
+    "additives": [
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "PROPYL GALLATE",
+        "cas": "121-79-9",
+        "score": 0.6216
+      },
+      {
+        "substance": "MONOSODIUM GLUTAMATE",
+        "cas": "142-47-2",
+        "score": 0.6019
+      },
+      {
+        "substance": "CLARY, OIL (SALVIA SCLAREA L.)",
+        "cas": "8016-63-5",
+        "score": 0.5522
+      }
+    ]
+  }
+]

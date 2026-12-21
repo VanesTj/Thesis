@@ -1,0 +1,36 @@
+{
+  "file_id": "in80_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "HYDROLYZED VEGETABLE PROTEIN",
+      "ins_number": null,
+      "fda_standard_name": "PROTEIN, VEGETABLE, HYDROLYZED"
+    },
+    {
+      "raw_text": "AUTOLYZED YEAST",
+      "ins_number": null,
+      "fda_standard_name": "YEAST EXTRACT AUTOLYZED"
+    },
+    {
+      "raw_text": "YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "BAKERS YEAST EXTRACT"
+    },
+    {
+      "raw_text": "SMOKE FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": "CHAR SMOKE FLAVOR"
+    },
+    {
+      "raw_text": "MODIFIED FOOD STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "TRICALCIUM PHOSPHATE",
+      "ins_number": "341(iii)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, TRIBASIC"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "file_id": "in36_2.json",
+  "total_additives": 20,
+  "additives": [
+    {
+      "raw_text": "TAPIOCA STARCH",
+      "ins_number": null,
+      "fda_standard_name": "TAPIOCA STARCH"
+    },
+    {
+      "raw_text": "MODIFIED FOOD STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "CARRAGEENAN",
+      "ins_number": "407",
+      "fda_standard_name": "CARRAGEENAN"
+    },
+    {
+      "raw_text": "SODIUM PHOSPHATE",
+      "ins_number": "339",
+      "fda_standard_name": "SODIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "MONO AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "PROPIONIC ACID",
+      "ins_number": "280",
+      "fda_standard_name": "PROPIONIC ACID"
+    },
+    {
+      "raw_text": "PHOSPHORIC ACID",
+      "ins_number": "338",
+      "fda_standard_name": "PHOSPHORIC ACID"
+    },
+    {
+      "raw_text": "DIACETYL TARTARIC ACID ESTERS OF MONO AND DIGLYCERIDES (DATEM)",
+      "ins_number": "472e",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, DIACETYLTARTARIC ACID ESTERS"
+    },
+    {
+      "raw_text": "CALCIUM SULFATE",
+      "ins_number": "516",
+      "fda_standard_name": "CALCIUM SULFATE"
+    },
+    {
+      "raw_text": "POTASSIUM BROMATE",
+      "ins_number": "924a",
+      "fda_standard_name": "POTASSIUM BROMATE"
+    },
+    {
+      "raw_text": "ASCORBIC ACID",
+      "ins_number": "300",
+      "fda_standard_name": "ASCORBIC ACID"
+    },
+    {
+      "raw_text": "L-CYSTEINE HYDROCHLORIDE",
+      "ins_number": "920",
+      "fda_standard_name": "L-CYSTEINE MONOHYDROCHLORIDE"
+    },
+    {
+      "raw_text": "CALCIUM PROPIONATE",
+      "ins_number": "282",
+      "fda_standard_name": "CALCIUM PROPIONATE"
+    },
+    {
+      "raw_text": "MINERAL OIL",
+      "ins_number": "905a",
+      "fda_standard_name": "MINERAL OIL, WHITE"
+    },
+    {
+      "raw_text": "L. CYSTEINE",
+      "ins_number": "920",
+      "fda_standard_name": "L-CYSTEINE"
+    }
+  ]
+}

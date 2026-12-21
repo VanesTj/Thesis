@@ -1,0 +1,41 @@
+{
+  "file_id": "in75_2.json",
+  "total_additives": 7,
+  "additives": [
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "BLUE 1 LAKE",
+      "ins_number": "133",
+      "fda_standard_name": "FD&C BLUE NO. 1, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "BLUE 2 LAKE",
+      "ins_number": "132",
+      "fda_standard_name": "FD&C BLUE NO. 2, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "RED 40 LAKE",
+      "ins_number": "129",
+      "fda_standard_name": "FD&C RED NO. 40, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "YELLOW 5 LAKE",
+      "ins_number": "102",
+      "fda_standard_name": "FD&C YELLOW NO. 5, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "YELLOW 6 LAKE",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6, ALUMINUM LAKE"
+    }
+  ]
+}

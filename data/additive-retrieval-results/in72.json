@@ -1,0 +1,37 @@
+[
+  {
+    "text": "POTATOES, VEGETABLES (CELERY, RED PEPPER, CHIVES), SOYA OIL, / COTTONSEED OIL FOR PASSOVER, SUGAR, WATER, ACIDIC ACID, EGGS, SALT, GUAR AND/OR ARABIC GUM, *MUSTARD FLOUR, EDTA ADDED TO PRESERVE FRESHNESS, LESS THAN 0.1 OF 1% OF POTASSIUM SORBATE AND SODIUM BENZOATE ADDED AS PRESERVATIVES.",
+    "additives": [
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.6752
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6595
+      },
+      {
+        "substance": "MUSTARD FLOUR",
+        "cas": "977071-79-6",
+        "score": 0.6215
+      },
+      {
+        "substance": "PEPPER, RED",
+        "cas": "977184-01-2",
+        "score": 0.615
+      },
+      {
+        "substance": "POTASSIUM SORBATE",
+        "cas": "24634-61-5",
+        "score": 0.6142
+      },
+      {
+        "substance": "CHIVES (ALLIUM SCHOENOPRASUM L.)",
+        "cas": "977050-37-5",
+        "score": 0.553
+      }
+    ]
+  }
+]

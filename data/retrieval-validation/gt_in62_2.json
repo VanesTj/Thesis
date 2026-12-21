@@ -1,0 +1,31 @@
+{
+  "file_id": "in62_2.json",
+  "total_additives": 5,
+  "additives": [
+    {
+      "raw_text": "LECITHIN, ENZYME-MODIFIED",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN, ENZYME-MODIFIED"
+    },
+    {
+      "raw_text": "HYDROXYLATED LECITHIN",
+      "ins_number": null,
+      "fda_standard_name": "HYDROXYLATED LECITHIN"
+    },
+    {
+      "raw_text": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "MOLASSES (SACCHARUM OFFICINARUM L.)"
+    },
+    {
+      "raw_text": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+      "ins_number": null,
+      "fda_standard_name": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    }
+  ]
+}

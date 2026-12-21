@@ -1,0 +1,22 @@
+[
+  {
+    "text": "SOLUTION INGREDIENTS: WATER, LESS THAN 2% POTASSIUM LACTATE, VINEGAR, SODIUM PHOSPHATE, SALT, FLAVORING. COATING INGREDIENTS: DEHYDRATED GARLIC AND ONION, SALT, SPICES, SUGAR, SODIUM DIACETATE, DEHYDRATED RED BELL PEPPERS, CITRIC ACID AND DEHYDRATED PARSLEY.",
+    "additives": [
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.5999
+      },
+      {
+        "substance": "ONION, OIL (ALLIUM CEPA L.)",
+        "cas": "8002-72-0",
+        "score": 0.5622
+      },
+      {
+        "substance": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+        "cas": "7785-88-8",
+        "score": 0.5543
+      }
+    ]
+  }
+]

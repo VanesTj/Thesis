@@ -1,0 +1,16 @@
+{
+  "file_id": "in89_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "TBHQ",
+      "ins_number": "319",
+      "fda_standard_name": "TERT-BUTYLHYDROQUINONE"
+    },
+    {
+      "raw_text": "SUCRALOSE",
+      "ins_number": "955",
+      "fda_standard_name": "SUCRALOSE"
+    }
+  ]
+}

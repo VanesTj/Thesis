@@ -1,0 +1,42 @@
+[
+  {
+    "text": "DEXTROSE, MALTODEXTRIN, CITRIC ACID, AND LESS THAN 2% OF NATURAL FLAVORS, BLUE 1 LAKE, BLUE 2 LAKE, RED 40 LAKE, YELLOW 5 LAKE, YELLOW 6 LAKE.",
+    "additives": [
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "DEXTROSE",
+        "cas": "50-99-7",
+        "score": 0.6784
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "FD&C YELLOW NO. 5, ALUMINUM LAKE",
+        "cas": "12225-21-7",
+        "score": 0.6286
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6, ALUMINUM LAKE",
+        "cas": "15790-07-5",
+        "score": 0.6003
+      },
+      {
+        "substance": "FD&C BLUE NO. 1, ALUMINUM LAKE",
+        "cas": "68921-42-6",
+        "score": 0.5618
+      },
+      {
+        "substance": "FD&C RED NO. 40, CALCIUM LAKE",
+        "cas": "977011-17-8",
+        "score": 0.5527
+      }
+    ]
+  }
+]

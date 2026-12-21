@@ -1,0 +1,41 @@
+{
+  "file_id": "in67_2.json",
+  "total_additives": 7,
+  "additives": [
+    {
+      "raw_text": "WHEAT GLUTEN",
+      "ins_number": null,
+      "fda_standard_name": "WHEAT GLUTEN"
+    },
+    {
+      "raw_text": "RENNET",
+      "ins_number": null,
+      "fda_standard_name": "RENNET"
+    },
+    {
+      "raw_text": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "MOLASSES (SACCHARUM OFFICINARUM L.)"
+    },
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL"
+    },
+    {
+      "raw_text": "YEASTS",
+      "ins_number": null,
+      "fda_standard_name": "YEASTS"
+    },
+    {
+      "raw_text": "POTATO STARCH",
+      "ins_number": null,
+      "fda_standard_name": "POTATO STARCH"
+    },
+    {
+      "raw_text": "PARMESAN CHEESE, REGGIANO CHEESE",
+      "ins_number": null,
+      "fda_standard_name": "PARMESAN CHEESE, REGGIANO CHEESE"
+    }
+  ]
+}

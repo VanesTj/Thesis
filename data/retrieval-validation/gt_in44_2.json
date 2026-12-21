@@ -1,0 +1,36 @@
+{
+  "file_id": "in44_2.json",
+  "total_additives": 6,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "PECTIN",
+      "ins_number": "440",
+      "fda_standard_name": "PECTIN"
+    },
+    {
+      "raw_text": "LOCUST BEAN GUM",
+      "ins_number": "410",
+      "fda_standard_name": "LOCUST (CAROB) BEAN GUM"
+    },
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "TRICALCIUM CITRATE",
+      "ins_number": "333(iii)",
+      "fda_standard_name": "CALCIUM CITRATE"
+    },
+    {
+      "raw_text": "SODIUM CITRATE",
+      "ins_number": "331",
+      "fda_standard_name": "TRISODIUM CITRATE"
+    }
+  ]
+}

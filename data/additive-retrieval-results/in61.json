@@ -1,0 +1,22 @@
+[
+  {
+    "text": "SOYBEAN OIL, WATER, WHOLE EGGS AND EGG YOLKS, DISTILLED VINEGAR, SALT, SUGAR, LEMON JUICE CONCENTRATE, CALCIUM DISODIUM EDTA (TO PROTECT QUALITY), NATURAL FLAVORS.",
+    "additives": [
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6303
+      },
+      {
+        "substance": "EDTA, CALCIUM DISODIUM",
+        "cas": "62-33-9",
+        "score": 0.6259
+      },
+      {
+        "substance": "LIME, JUICE",
+        "cas": "977026-98-4",
+        "score": 0.56
+      }
+    ]
+  }
+]

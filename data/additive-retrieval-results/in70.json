@@ -1,0 +1,62 @@
+[
+  {
+    "text": "WHOLE GRAIN ROLLED OATS, BROWN SUGAR, WHOLE GRAIN WHEAT, WHOLE GRAIN RICE, CANOLA OIL, CINNAMON, CORN SYRUP, WHEY (FROM MILK), WILDFLOWER HONEY, SUGAR. VITAMINS AND MINERALS: NIACINAMIDE, REDUCED IRON, ZINC OXIDE (SOURCE OF ZINC), VITAMIN B6, VITAMIN A PALMITATE, RIBOFLAVIN (VITAMIN B2), THIAMIN MONONITRATE (VITAMIN B1), FOLIC ACID, VITAMIN B12, VITAMIN D.",
+    "additives": [
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.7134
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.7109
+      },
+      {
+        "substance": "CINNAMON (CINNAMOMUM SPP.)",
+        "cas": "977000-66-0",
+        "score": 0.7065
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6695
+      },
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.6626
+      },
+      {
+        "substance": "VITAMIN D",
+        "cas": "1406-16-2",
+        "score": 0.6564
+      },
+      {
+        "substance": "ZINC OXIDE",
+        "cas": "1314-13-2",
+        "score": 0.6487
+      },
+      {
+        "substance": "VITAMIN B-12",
+        "cas": "68-19-9",
+        "score": 0.6068
+      },
+      {
+        "substance": "WHEY",
+        "cas": "92129-90-3",
+        "score": 0.5856
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.5709
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      }
+    ]
+  }
+]

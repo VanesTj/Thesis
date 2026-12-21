@@ -1,0 +1,27 @@
+[
+  {
+    "text": "PORK, WATER, CALCIUM REDUCED DRIED SKIM MILK, CONTAINS LESS THAN 2% OF THE FOLLOWING, SALT, CORN SYRUP SOLIDS, POTASSIUM LACTATE, DEXTROSE, SUGAR, FLAVORINGS, SODIUM DIACETATE, SODIUM ERYTHORBATE, SODIUM NITRITE.",
+    "additives": [
+      {
+        "substance": "DEXTROSE",
+        "cas": "50-99-7",
+        "score": 0.6784
+      },
+      {
+        "substance": "POTASSIUM NITRITE",
+        "cas": "7758-09-0",
+        "score": 0.6659
+      },
+      {
+        "substance": "POTASSIUM LACTATE",
+        "cas": "996-31-6",
+        "score": 0.6382
+      },
+      {
+        "substance": "SODIUM ERYTHORBATE",
+        "cas": "6381-77-7",
+        "score": 0.5601
+      }
+    ]
+  }
+]

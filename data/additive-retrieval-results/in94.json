@@ -1,0 +1,22 @@
+[
+  {
+    "text": "CULTURED PASTEURIZED SKIM MILK, SUGAR, VANILLA EXTRACT, PECTIN, LOCUST BEAN GUM.",
+    "additives": [
+      {
+        "substance": "VANILLA, EXTRACT (VANILLA SPP.)",
+        "cas": "8024-06-4",
+        "score": 0.6988
+      },
+      {
+        "substance": "LOCUST (CAROB) BEAN GUM",
+        "cas": "9000-40-2",
+        "score": 0.698
+      },
+      {
+        "substance": "PECTIN, MODIFIED",
+        "cas": "977091-87-4",
+        "score": 0.6525
+      }
+    ]
+  }
+]

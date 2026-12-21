@@ -1,0 +1,122 @@
+[
+  {
+    "text": "MADE FROM: SUGAR, WATER, VEGETABLE OILS (SOYBEAN, PALM, PALM KERNEL, HYDROGENATED COTTONSEED AND/OR CANOLA), BLEACHED WHEAT FLOUR, EGGS, CORN SYRUP, HIGH FRUCTOSE CORN SYRUP, CONTAINS 2 PERCENT OR LESS OF: MODIFIED CORNSTARCH, DEXTROSE, MALTODEXTRIN, POLYGLYCEROL ESTERS OF FATTY ACIDS, BAKING POWDER (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORNSTARCH, MONOCALCIUM PHOSPHATE), SALT, NATURAL FLAVORS, BAKING SODA, GLYCERYL-LACTO ESTERS OF FATTY ACIDS, KEY LIME JUICE CONCENTRATE, MONO AND DIGLYCERIDES, CITRIC ACID, REDUCED MINERAL WHEY, SODIUM CASEINATE, GUAR GUM, GELATIN, NONFAT MILK, SODIUM CITRATE, MILK, POLYSORBATE 60, SOY LECITHIN, XANTHAN GUM, WHEY, YELLOW 5 LAKE, BLUE 1 LAKE, ANNATTO EXTRACT (COLOR).  CONTAINS: EGG, WHEAT, MILK, SOY.",
+    "additives": [
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7458
+      },
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.7351
+      },
+      {
+        "substance": "LACTYLATED FATTY ACID ESTERS OF GLYCEROL AND PROPYLENE GLYCOL",
+        "cas": "977050-66-0",
+        "score": 0.7028
+      },
+      {
+        "substance": "POLYGLYCEROL ESTERS OF FATTY ACIDS",
+        "cas": "977050-69-3",
+        "score": 0.6975
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6885
+      },
+      {
+        "substance": "SODIUM CASEINATE",
+        "cas": "9005-46-3",
+        "score": 0.6879
+      },
+      {
+        "substance": "DEXTROSE",
+        "cas": "50-99-7",
+        "score": 0.6784
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "SUCCINYLATED GELATIN",
+        "cas": "68915-24-2",
+        "score": 0.645
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CORNSTARCH",
+        "cas": "977050-51-3",
+        "score": 0.6328
+      },
+      {
+        "substance": "FD&C YELLOW NO. 5, ALUMINUM LAKE",
+        "cas": "12225-21-7",
+        "score": 0.6286
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6127
+      },
+      {
+        "substance": "SODIUM BICARBONATE",
+        "cas": "144-55-8",
+        "score": 0.6084
+      },
+      {
+        "substance": "ANNATTO, EXTRACT (BIXA ORELLANA L.)",
+        "cas": "1393-63-1",
+        "score": 0.5975
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:  DISTARCH OXYPROPANOL",
+        "cas": "977043-57-4",
+        "score": 0.5962
+      },
+      {
+        "substance": "SODIUM PECTINATE",
+        "cas": "9005-59-8",
+        "score": 0.5931
+      },
+      {
+        "substance": "HIGH FRUCTOSE CORN SYRUP",
+        "cas": "977042-84-4",
+        "score": 0.5918
+      },
+      {
+        "substance": "LACTALBUMIN PHOSPHATE",
+        "cas": "977051-00-5",
+        "score": 0.5791
+      },
+      {
+        "substance": "CORN SYRUP",
+        "cas": "977004-12-8",
+        "score": 0.5696
+      },
+      {
+        "substance": "FD&C BLUE NO. 1, ALUMINUM LAKE",
+        "cas": "68921-42-6",
+        "score": 0.5618
+      },
+      {
+        "substance": "LIME, JUICE",
+        "cas": "977026-98-4",
+        "score": 0.5608
+      }
+    ]
+  }
+]

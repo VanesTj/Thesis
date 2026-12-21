@@ -1,0 +1,77 @@
+[
+  {
+    "text": "ENRICHED FLOUR [WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], WATER, NON FAT MILK, SOYBEAN OIL, WHEY SOLIDS, SUGAR, LEAVENING [SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, MONOCALCIUM PHOSPHATE], WHOLE EGGS, SOY LECITHIN, SALT, CALCIUM PHOSPHATE, CALCIUM CARBONATE, VITAMIN A PALMITATE, NIACIN, REDUCED IRON, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMIN MONONITRATE & CYANOCOBALAMIN.",
+    "additives": [
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.7246
+      },
+      {
+        "substance": "PYRIDOXINE HYDROCHLORIDE",
+        "cas": "58-56-0",
+        "score": 0.6968
+      },
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.6626
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6564
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6303
+      },
+      {
+        "substance": "CALCIUM CARBONATE",
+        "cas": "471-34-1",
+        "score": 0.6283
+      },
+      {
+        "substance": "SODIUM BICARBONATE",
+        "cas": "144-55-8",
+        "score": 0.6084
+      },
+      {
+        "substance": "CALCIUM HEXAMETAPHOSPHATE",
+        "cas": "10102-76-8",
+        "score": 0.6024
+      },
+      {
+        "substance": "IRON, ELEMENTAL",
+        "cas": "7439-89-6",
+        "score": 0.5973
+      },
+      {
+        "substance": "THIAMINE",
+        "cas": "59-43-8",
+        "score": 0.5794
+      },
+      {
+        "substance": "LACTALBUMIN PHOSPHATE",
+        "cas": "977051-00-5",
+        "score": 0.5655
+      }
+    ]
+  }
+]

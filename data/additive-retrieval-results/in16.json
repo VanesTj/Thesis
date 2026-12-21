@@ -1,0 +1,42 @@
+[
+  {
+    "text": "WATER, SOYBEAN OIL, VINEGAR, SUGAR, EGG YOLKS, SALT, CONTAINS LESS THAN 2% OF: WHEY, NATURAL FLAVORS, DRIED ONION, FOOD STARCH-MODIFIED, DRIED BUTTERMILK, NONFAT DRY MILK, MONOSODIUM GLUTAMATE, PHOSPHORIC ACID, XANTHAN GUM, DRIED GARLIC, SORBIC ACID AND CALCIUM DISODIUM EDTA AS PRESERVATIVES, POLYSORBATE 60, SPICE, DRIED PARSLEY.",
+    "additives": [
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.7973
+      },
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7458
+      },
+      {
+        "substance": "PHOSPHORIC ACID",
+        "cas": "7664-38-2",
+        "score": 0.6547
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6303
+      },
+      {
+        "substance": "CALCIUM SORBATE",
+        "cas": "7492-55-9",
+        "score": 0.6115
+      },
+      {
+        "substance": "PARSLEY (PETROSELINUM SPP.)",
+        "cas": "977051-58-3",
+        "score": 0.6066
+      },
+      {
+        "substance": "MONOSODIUM GLUTAMATE",
+        "cas": "142-47-2",
+        "score": 0.6019
+      }
+    ]
+  }
+]

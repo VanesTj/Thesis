@@ -1,0 +1,71 @@
+{
+  "file_id": "in74_2.json",
+  "total_additives": 13,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "HYDROLYZED CORN AND SOY PROTEIN",
+      "ins_number": null,
+      "fda_standard_name": "PROTEIN, VEGETABLE, HYDROLYZED"
+    },
+    {
+      "raw_text": "MONOSODIUM GLUTAMATE",
+      "ins_number": "621",
+      "fda_standard_name": "MONOSODIUM GLUTAMATE"
+    },
+    {
+      "raw_text": "TURMERIC (COLOR)",
+      "ins_number": "100",
+      "fda_standard_name": "TURMERIC (CURCUMA LONGA L.)"
+    },
+    {
+      "raw_text": "CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "CARAMEL (COLOR)",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "ANNATTO (COLOR)",
+      "ins_number": "160b",
+      "fda_standard_name": "ANNATTO, EXTRACT (BIXA ORELLANA L.)"
+    },
+    {
+      "raw_text": "CALCIUM PROPIONATE",
+      "ins_number": "282",
+      "fda_standard_name": "CALCIUM PROPIONATE"
+    }
+  ]
+}

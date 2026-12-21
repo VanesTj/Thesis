@@ -1,0 +1,16 @@
+{
+  "file_id": "in25_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "SODIUM TRIPOLYPHOSPHATE",
+      "ins_number": "451(i)",
+      "fda_standard_name": "SODIUM TRIPOLYPHOSPHATE"
+    },
+    {
+      "raw_text": "SODIUM BISULFITE",
+      "ins_number": "222",
+      "fda_standard_name": "SODIUM BISULFITE"
+    }
+  ]
+}

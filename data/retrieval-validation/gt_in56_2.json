@@ -1,0 +1,21 @@
+{
+  "file_id": "in56_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "MODIFIED CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "ERYTHORBIC ACID",
+      "ins_number": "315",
+      "fda_standard_name": "ERYTHORBIC ACID"
+    },
+    {
+      "raw_text": "FLAVORING",
+      "ins_number": null,
+      "fda_standard_name": null
+    }
+  ]
+}

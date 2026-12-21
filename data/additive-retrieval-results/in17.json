@@ -1,0 +1,32 @@
+[
+  {
+    "text": "PREWASHED QUINOA, TOMATO, GARLIC AND ONION POWDER, DEHYDRATED SUN-DRIED TOMATOES AND ONION, SEA SALT, YEAST EXTRACT, SUGAR, BASIL, CITRIC ACID, PAPRIKA OLEORESIN.",
+    "additives": [
+      {
+        "substance": "BAKERS YEAST EXTRACT",
+        "cas": "8013-01-2",
+        "score": 0.6883
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "BASIL (OCIMUM BASILICUM L.)",
+        "cas": "977050-14-8",
+        "score": 0.6008
+      },
+      {
+        "substance": "PAPRIKA OLEORESIN (CAPSICUM ANNUUM L.)",
+        "cas": "68917-78-2",
+        "score": 0.6004
+      },
+      {
+        "substance": "TOMATO LYCOPENE",
+        "cas": "502-65-8",
+        "score": 0.5552
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "file_id": "in42_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "THIAMIN MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    }
+  ]
+}

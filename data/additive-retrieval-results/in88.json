@@ -1,0 +1,22 @@
+[
+  {
+    "text": "SUGAR, COCOA BUTTER, PIEDMONT HAZELNUTS, CHOCOLATE LIQUOR, DRY WHOLE MILK, ALMONDS, SOY LECITHIN (AN EMULSIFIER), VANILLIN (ARTIFICIAL FLAVOR).",
+    "additives": [
+      {
+        "substance": "HYDROXYLATED LECITHIN",
+        "cas": "8029-76-3",
+        "score": 0.6661
+      },
+      {
+        "substance": "VANILLIN 1,2-BUTYLENE GLYCOL ACETAL",
+        "cas": "63253-24-7",
+        "score": 0.6566
+      },
+      {
+        "substance": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+        "cas": "85665-33-4",
+        "score": 0.6272
+      }
+    ]
+  }
+]

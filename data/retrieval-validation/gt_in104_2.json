@@ -1,0 +1,26 @@
+{
+  "file_id": "in104_2.json",
+  "total_additives": 4,
+  "additives": [
+    {
+      "raw_text": "DEXTROSE",
+      "ins_number": null,
+      "fda_standard_name": "DEXTROSE"
+    },
+    {
+      "raw_text": "POTASSIUM NITRITE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM NITRITE"
+    },
+    {
+      "raw_text": "POTASSIUM LACTATE",
+      "ins_number": "326",
+      "fda_standard_name": "POTASSIUM LACTATE"
+    },
+    {
+      "raw_text": "SODIUM ERYTHORBATE",
+      "ins_number": "316",
+      "fda_standard_name": "SODIUM ERYTHORBATE"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "file_id": "in94_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "PECTIN",
+      "ins_number": "440",
+      "fda_standard_name": "PECTIN"
+    },
+    {
+      "raw_text": "LOCUST BEAN GUM",
+      "ins_number": "410",
+      "fda_standard_name": "LOCUST (CAROB) BEAN GUM"
+    }
+  ]
+}

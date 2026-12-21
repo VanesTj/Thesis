@@ -1,0 +1,41 @@
+{
+  "file_id": "in102_2.json",
+  "total_additives": 7,
+  "additives": [
+    {
+      "raw_text": "XANTHAN GUM",
+      "ins_number": "415",
+      "fda_standard_name": "XANTHAN GUM"
+    },
+    {
+      "raw_text": "CARAMEL COLOR",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "MOLASSES (SACCHARUM OFFICINARUM L.)"
+    },
+    {
+      "raw_text": "CALCIUM SORBATE",
+      "ins_number": null,
+      "fda_standard_name": "CALCIUM SORBATE"
+    },
+    {
+      "raw_text": "PEANUT OIL",
+      "ins_number": null,
+      "fda_standard_name": "PEANUT OIL"
+    },
+    {
+      "raw_text": "RICE, MILLED",
+      "ins_number": null,
+      "fda_standard_name": "RICE, MILLED"
+    },
+    {
+      "raw_text": "CARBOHYDRASE FROM ASPERGILLUS ORYZAE",
+      "ins_number": null,
+      "fda_standard_name": "CARBOHYDRASE FROM ASPERGILLUS ORYZAE"
+    }
+  ]
+}

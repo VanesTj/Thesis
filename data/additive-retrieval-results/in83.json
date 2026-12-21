@@ -1,0 +1,12 @@
+[
+  {
+    "text": "APPLES, SUGAR, WATER, ASCORBIC ACID (VITAMIN C).",
+    "additives": [
+      {
+        "substance": "ASCORBIC ACID",
+        "cas": "50-81-7",
+        "score": 0.6186
+      }
+    ]
+  }
+]

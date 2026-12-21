@@ -1,0 +1,101 @@
+{
+  "file_id": "in95_2.json",
+  "total_additives": 19,
+  "additives": [
+    {
+      "raw_text": "MODIFIED CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "POLYGLYCEROL ESTERS OF FATTY ACIDS",
+      "ins_number": "475",
+      "fda_standard_name": "POLYGLYCEROL ESTERS OF FATTY ACIDS"
+    },
+    {
+      "raw_text": "SODIUM ACID PYROPHOSPHATE",
+      "ins_number": "450(i)",
+      "fda_standard_name": "SODIUM ACID PYROPHOSPHATE"
+    },
+    {
+      "raw_text": "SODIUM BICARBONATE",
+      "ins_number": "500(ii)",
+      "fda_standard_name": "SODIUM BICARBONATE"
+    },
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "MONOCALCIUM PHOSPHATE",
+      "ins_number": "341(i)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, MONOBASIC"
+    },
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "GLYCERYL-LACTO ESTERS OF FATTY ACIDS",
+      "ins_number": "472b",
+      "fda_standard_name": "GLYCERYL-LACTO ESTERS OF FATTY ACIDS"
+    },
+    {
+      "raw_text": "MONO AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "GELATIN",
+      "ins_number": null,
+      "fda_standard_name": "GELATIN"
+    },
+    {
+      "raw_text": "SODIUM CITRATE",
+      "ins_number": "331",
+      "fda_standard_name": "TRISODIUM CITRATE"
+    },
+    {
+      "raw_text": "POLYSORBATE 60",
+      "ins_number": "435",
+      "fda_standard_name": "POLYSORBATE 60"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "XANTHAN GUM",
+      "ins_number": "415",
+      "fda_standard_name": "XANTHAN GUM"
+    },
+    {
+      "raw_text": "YELLOW 5 LAKE",
+      "ins_number": "102",
+      "fda_standard_name": "FD&C YELLOW NO. 5, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "BLUE 1 LAKE",
+      "ins_number": "133",
+      "fda_standard_name": "FD&C BLUE NO. 1, ALUMINUM LAKE"
+    },
+    {
+      "raw_text": "ANNATTO EXTRACT",
+      "ins_number": "160b",
+      "fda_standard_name": "ANNATTO, EXTRACT (BIXA ORELLANA L.)"
+    }
+  ]
+}

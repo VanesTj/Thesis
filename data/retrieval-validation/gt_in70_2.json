@@ -1,0 +1,76 @@
+{
+  "file_id": "in70_2.json",
+  "total_additives": 14,
+  "additives": [
+    {
+      "raw_text": "NIACINAMIDE",
+      "ins_number": null,
+      "fda_standard_name": "NIACINAMIDE"
+    },
+    {
+      "raw_text": "REDUCED IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "ZINC OXIDE",
+      "ins_number": null,
+      "fda_standard_name": "ZINC OXIDE"
+    },
+    {
+      "raw_text": "VITAMIN B6",
+      "ins_number": null,
+      "fda_standard_name": "PYRIDOXINE HYDROCHLORIDE"
+    },
+    {
+      "raw_text": "VITAMIN A PALMITATE",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "THIAMIN MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "VITAMIN B12",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN B-12"
+    },
+    {
+      "raw_text": "VITAMIN D",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN D"
+    },
+    {
+      "raw_text": "CINNAMON (CINNAMOMUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "CINNAMON (CINNAMOMUM SPP.)"
+    },
+    {
+      "raw_text": "WHEY",
+      "ins_number": null,
+      "fda_standard_name": "WHEY"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    }
+  ]
+}

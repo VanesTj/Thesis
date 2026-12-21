@@ -1,0 +1,91 @@
+{
+  "file_id": "in35_2.json",
+  "total_additives": 17,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "MONO-AND DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "SODIUM BENZOATE",
+      "ins_number": "211",
+      "fda_standard_name": "SODIUM BENZOATE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "NATURAL AND ARTIFICIAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "BETA CAROTENE [COLOR]",
+      "ins_number": "160a",
+      "fda_standard_name": "BETA-CAROTENE"
+    },
+    {
+      "raw_text": "VITAMIN A PALMITATE",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "BAKING SODA",
+      "ins_number": "500(ii)",
+      "fda_standard_name": "SODIUM BICARBONATE"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE",
+      "ins_number": "541(i)",
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    },
+    {
+      "raw_text": "MODIFIED CORN STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "SODIUM ALGINATE",
+      "ins_number": "401",
+      "fda_standard_name": "ALGINATE, SODIUM"
+    }
+  ]
+}

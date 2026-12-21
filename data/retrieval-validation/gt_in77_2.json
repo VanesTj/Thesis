@@ -1,0 +1,41 @@
+{
+  "file_id": "in77_2.json",
+  "total_additives": 7,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "MALIC ACID",
+      "ins_number": "296",
+      "fda_standard_name": "MALIC ACID"
+    },
+    {
+      "raw_text": "PECTIN",
+      "ins_number": "440",
+      "fda_standard_name": "PECTIN"
+    },
+    {
+      "raw_text": "COLORED WITH VEGETABLE JUICE",
+      "ins_number": null,
+      "fda_standard_name": "VEGETABLE JUICE"
+    },
+    {
+      "raw_text": "CARNAUBA WAX",
+      "ins_number": "903",
+      "fda_standard_name": "CARNAUBA WAX (COPERNICIA CERIFERA (ARRUDA) MART.)"
+    },
+    {
+      "raw_text": "ASCORBIC ACID",
+      "ins_number": "300",
+      "fda_standard_name": "ASCORBIC ACID"
+    },
+    {
+      "raw_text": "FERRIC ORTHOPHOSPHATE",
+      "ins_number": null,
+      "fda_standard_name": "FERRIC PHOSPHATE"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "text": "CULTURED PASTEURIZED SKIM MILK, SUGAR, NATURAL FLAVOR, PECTIN, LOCUST BEAN GUM, GUAR GUM, TRICALCIUM CITRATE, SODIUM CITRATE. CONTAINS FIVE LIVE ACTIVE CULTURES INCLUDING S. THERMOPHILUS, L. BULGARICUS, L. ACIDOPHILUS, BIFIDUS AND L CASEI.",
+    "additives": [
+      {
+        "substance": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))",
+        "cas": "9000-30-0",
+        "score": 0.7351
+      },
+      {
+        "substance": "LOCUST (CAROB) BEAN GUM",
+        "cas": "9000-40-2",
+        "score": 0.7127
+      },
+      {
+        "substance": "PECTIN, MODIFIED",
+        "cas": "977091-87-4",
+        "score": 0.6525
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "file_id": "in29_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "POTASSIUM NITRITE",
+      "ins_number": null,
+      "fda_standard_name": "POTASSIUM NITRITE"
+    },
+    {
+      "raw_text": "SODIUM ERYTHORBATE",
+      "ins_number": "316",
+      "fda_standard_name": "SODIUM ERYTHORBATE"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    }
+  ]
+}

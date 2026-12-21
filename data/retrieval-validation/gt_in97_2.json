@@ -1,0 +1,16 @@
+{
+  "file_id": "in97_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "SUNFLOWER LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    }
+  ]
+}

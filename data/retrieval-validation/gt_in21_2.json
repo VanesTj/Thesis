@@ -1,0 +1,146 @@
+{
+  "file_id": "in21_2.json",
+  "total_additives": 28,
+  "additives": [
+    {
+      "raw_text": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH"
+    },
+    {
+      "raw_text": "XANTHAN GUM",
+      "ins_number": "415",
+      "fda_standard_name": "XANTHAN GUM"
+    },
+    {
+      "raw_text": "POTASSIUM SORBATE",
+      "ins_number": "202",
+      "fda_standard_name": "POTASSIUM SORBATE"
+    },
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+      "ins_number": null,
+      "fda_standard_name": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE"
+    },
+    {
+      "raw_text": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+      "ins_number": null,
+      "fda_standard_name": "MONO- AND DIGLYCERIDES, ETHOXYLATED"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "POLYGLYCEROL ESTERS OF FATTY ACIDS",
+      "ins_number": "475",
+      "fda_standard_name": "POLYGLYCEROL ESTERS OF FATTY ACIDS"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "WHEAT STARCH",
+      "ins_number": null,
+      "fda_standard_name": "WHEAT STARCH"
+    },
+    {
+      "raw_text": "TITANIUM DIOXIDE",
+      "ins_number": "171",
+      "fda_standard_name": "TITANIUM DIOXIDE"
+    },
+    {
+      "raw_text": "CARRAGEENAN GUM",
+      "ins_number": "407",
+      "fda_standard_name": "CARRAGEENAN"
+    },
+    {
+      "raw_text": "SOYBEAN OIL, HYDROGENATED",
+      "ins_number": null,
+      "fda_standard_name": "SOYBEAN OIL, HYDROGENATED"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "ALUM (DOUBLE SULFATE OF AL AND NH4, K, OR NA)",
+      "ins_number": null,
+      "fda_standard_name": "ALUM (DOUBLE SULFATE OF AL AND NH4, K, OR NA)"
+    },
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "SODIUM ALUMINUM PHOSPHATE",
+      "ins_number": "541(i)",
+      "fda_standard_name": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC"
+    },
+    {
+      "raw_text": "CALCIUM STEAROYL-2-LACTYLATE",
+      "ins_number": "482(i)",
+      "fda_standard_name": "CALCIUM STEAROYL-2-LACTYLATE"
+    },
+    {
+      "raw_text": "SODIUM STEAROYL LACTYLATE",
+      "ins_number": "481(i)",
+      "fda_standard_name": "SODIUM STEAROYL-2-LACTYLATE"
+    },
+    {
+      "raw_text": "CARBOXYMETHYL CELLULOSE, SODIUM SALT",
+      "ins_number": "466",
+      "fda_standard_name": "CARBOXYMETHYL CELLULOSE, SODIUM SALT"
+    },
+    {
+      "raw_text": "COTTONSEED FLOUR, PARTIALLY DEFATTED, COOKED",
+      "ins_number": null,
+      "fda_standard_name": "COTTONSEED FLOUR, PARTIALLY DEFATTED, COOKED"
+    },
+    {
+      "raw_text": "GLYCERIN",
+      "ins_number": "422",
+      "fda_standard_name": "GLYCERIN"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    },
+    {
+      "raw_text": "METHYLCELLULOSE",
+      "ins_number": "461",
+      "fda_standard_name": "CELLULOSE, METHYL"
+    },
+    {
+      "raw_text": "SOY PROTEIN, ISOLATE",
+      "ins_number": null,
+      "fda_standard_name": "SOY PROTEIN, ISOLATE"
+    },
+    {
+      "raw_text": "CORN ENDOSPERM OIL",
+      "ins_number": null,
+      "fda_standard_name": "CORN ENDOSPERM OIL"
+    }
+  ]
+}

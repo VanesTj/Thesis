@@ -1,0 +1,152 @@
+[
+  {
+    "text": "WATER, CALCIUM CASEINATE, MILK PROTEIN CONCENTRATE, CANOLA OIL, MALTODEXTRIN, CELLULOSE GEL, NATURAL AND ARTIFICIAL FLAVOR, POTASSIUM PHOSPHATE, MONO AND DIGLYCERIDES, POTASSIUMCITRATE, SOY LECITHIN, SALT, SUCRALOSE, CARRAGEENAN, SODIUM CITRATE, CITRIC ACID, FD&C YELLOW 5, FD&C YELLOW 6, VITAMINS AND MINERALS: MAGNESIUM PHOSPHATE, SODIUM ASCORBATE, CALCIUM PHOSPHATE, VITAMIN E ACETATE, ZINC GLUCONATE, FERRIC ORTHOPHOSPHATE, NIACINAMIDE, CALCIUM PANTOTHENATE, MANGANESE SULFATE, VITAMIN A PALMITATE, PYRIDOXINE HYDROCHLORIDE, THIAMINE MONONITRATE, RIBOFLAVIN, CHROMIUM CHLORIDE, FOLIC ACID, BIOTIN, SODIUM MOLYBDATE, POTASSIUM IODIDE, PHYLLOQUINONE, SODIUM SELENITE, CYANOCOBALAMIN, CHOLECALCIFEROL",
+    "additives": [
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "POTASSIUM IODIDE",
+        "cas": "7681-11-0",
+        "score": 0.7376
+      },
+      {
+        "substance": "ZINC GLUCONATE",
+        "cas": "4468-02-4",
+        "score": 0.7282
+      },
+      {
+        "substance": "CALCIUM CASEINATE",
+        "cas": "9005-43-0",
+        "score": 0.7162
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.7134
+      },
+      {
+        "substance": "CARRAGEENAN",
+        "cas": "9000-07-1",
+        "score": 0.6975
+      },
+      {
+        "substance": "PYRIDOXINE HYDROCHLORIDE",
+        "cas": "58-56-0",
+        "score": 0.6968
+      },
+      {
+        "substance": "FERRIC PHOSPHATE",
+        "cas": "10045-86-0",
+        "score": 0.6925
+      },
+      {
+        "substance": "MONO- AND DIGLYCERIDES, ETHOXYLATED",
+        "cas": "61163-33-5",
+        "score": 0.6885
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.6626
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "POTASSIUM POLYMETAPHOSPHATE",
+        "cas": "7790-53-6",
+        "score": 0.6457
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "VITAMIN B-12",
+        "cas": "68-19-9",
+        "score": 0.6357
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CALCIUM PANTOTHENATE, CALCIUM CHLORIDE DOUBLE SALT",
+        "cas": "6363-38-8",
+        "score": 0.6263
+      },
+      {
+        "substance": "SODIUM ASCORBATE",
+        "cas": "134-03-2",
+        "score": 0.6162
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6, CALCIUM LAKE",
+        "cas": "977083-04-7",
+        "score": 0.6155
+      },
+      {
+        "substance": "CELLULOSE, MICROCRYSTALLINE",
+        "cas": "977005-28-9",
+        "score": 0.6146
+      },
+      {
+        "substance": "WHEY PROTEIN CONCENTRATE",
+        "cas": "977102-05-8",
+        "score": 0.6122
+      },
+      {
+        "substance": "SUCCISTEARIN",
+        "cas": "27216-62-2",
+        "score": 0.6035
+      },
+      {
+        "substance": "CALCIUM HEXAMETAPHOSPHATE",
+        "cas": "10102-76-8",
+        "score": 0.6024
+      },
+      {
+        "substance": "NIACINAMIDE",
+        "cas": "98-92-0",
+        "score": 0.6002
+      },
+      {
+        "substance": "SODIUM PECTINATE",
+        "cas": "9005-59-8",
+        "score": 0.5931
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6, ALUMINUM LAKE",
+        "cas": "15790-07-5",
+        "score": 0.5889
+      },
+      {
+        "substance": "MAGNESIUM PHOSPHATE, TRIBASIC",
+        "cas": "7757-87-1",
+        "score": 0.5689
+      },
+      {
+        "substance": "MANGANOUS OXIDE",
+        "cas": "1344-43-0",
+        "score": 0.5651
+      },
+      {
+        "substance": "POTASSIUM CAPRATE",
+        "cas": "13040-18-1",
+        "score": 0.5568
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "file_id": "in3_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "PARSLEY (PETROSELINUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "PARSLEY (PETROSELINUM SPP.)"
+    },
+    {
+      "raw_text": "GARLIC EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "GARLIC EXTRACT"
+    }
+  ]
+}

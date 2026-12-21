@@ -1,0 +1,101 @@
+{
+  "file_id": "in49_2.json",
+  "total_additives": 19,
+  "additives": [
+    {
+      "raw_text": "NIACIN",
+      "ins_number": null,
+      "fda_standard_name": "NIACIN"
+    },
+    {
+      "raw_text": "IRON",
+      "ins_number": null,
+      "fda_standard_name": "IRON, ELEMENTAL"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    },
+    {
+      "raw_text": "MODIFIED FOOD STARCH",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "AUTOLYZED YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "YEAST EXTRACT AUTOLYZED"
+    },
+    {
+      "raw_text": "XANTHAN GUM",
+      "ins_number": "415",
+      "fda_standard_name": "XANTHAN GUM"
+    },
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "SODIUM STEAROYL LACTYLATE",
+      "ins_number": "481(i)",
+      "fda_standard_name": "SODIUM STEAROYL-2-LACTYLATE"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "LACTIC ACID",
+      "ins_number": "270",
+      "fda_standard_name": "LACTIC ACID"
+    },
+    {
+      "raw_text": "MONO & DIGLYCERIDES",
+      "ins_number": "471",
+      "fda_standard_name": "MONO- AND DIGLYCERIDES"
+    },
+    {
+      "raw_text": "SODIUM PHOSPHATE",
+      "ins_number": "339",
+      "fda_standard_name": "SODIUM PHOSPHATE, TRIBASIC"
+    },
+    {
+      "raw_text": "ANNATTO EXTRACT",
+      "ins_number": "160b",
+      "fda_standard_name": "ANNATTO, EXTRACT (BIXA ORELLANA L.)"
+    },
+    {
+      "raw_text": "FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "TURMERIC EXTRACT",
+      "ins_number": "100",
+      "fda_standard_name": "TURMERIC, OLEORESIN (CURCUMA LONGA L.)"
+    },
+    {
+      "raw_text": "POTASSIUM HYDROXIDE",
+      "ins_number": "525",
+      "fda_standard_name": "POTASSIUM HYDROXIDE"
+    }
+  ]
+}

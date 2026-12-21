@@ -1,0 +1,16 @@
+{
+  "file_id": "in13_2.json",
+  "total_additives": 2,
+  "additives": [
+    {
+      "raw_text": "PEPPER, BLACK (PIPER NIGRUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "PEPPER, BLACK (PIPER NIGRUM L.)"
+    },
+    {
+      "raw_text": "GARLIC",
+      "ins_number": null,
+      "fda_standard_name": "GARLIC"
+    }
+  ]
+}

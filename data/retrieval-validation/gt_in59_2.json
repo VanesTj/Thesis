@@ -1,0 +1,61 @@
+{
+  "file_id": "in59_2.json",
+  "total_additives": 11,
+  "additives": [
+    {
+      "raw_text": "SODIUM ASCORBATE",
+      "ins_number": "301",
+      "fda_standard_name": "SODIUM ASCORBATE"
+    },
+    {
+      "raw_text": "ASCORBIC ACID",
+      "ins_number": "300",
+      "fda_standard_name": "ASCORBIC ACID"
+    },
+    {
+      "raw_text": "FERROUS FUMARATE",
+      "ins_number": null,
+      "fda_standard_name": "FERROUS FUMARATE"
+    },
+    {
+      "raw_text": "VITAMIN A (PALMITATE)",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN A PALMITATE"
+    },
+    {
+      "raw_text": "NIACINAMIDE",
+      "ins_number": null,
+      "fda_standard_name": "NIACINAMIDE"
+    },
+    {
+      "raw_text": "RIBOFLAVIN",
+      "ins_number": null,
+      "fda_standard_name": "RIBOFLAVIN"
+    },
+    {
+      "raw_text": "THIAMINE MONONITRATE",
+      "ins_number": null,
+      "fda_standard_name": "THIAMINE MONONITRATE"
+    },
+    {
+      "raw_text": "PYRIDOXINE HYDROCHLORIDE",
+      "ins_number": null,
+      "fda_standard_name": "PYRIDOXINE HYDROCHLORIDE"
+    },
+    {
+      "raw_text": "CHOLECALCIFEROL",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN D-3"
+    },
+    {
+      "raw_text": "CYANOCOBALAMIN",
+      "ins_number": null,
+      "fda_standard_name": "VITAMIN B-12"
+    },
+    {
+      "raw_text": "FOLIC ACID",
+      "ins_number": null,
+      "fda_standard_name": "FOLIC ACID"
+    }
+  ]
+}

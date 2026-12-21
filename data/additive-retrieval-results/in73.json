@@ -1,0 +1,22 @@
+[
+  {
+    "text": "ORGANIC DRY ROASTED PEANUTS, ORGANIC HONEY, ORGANIC MILK PROTEIN CONCENTRATE, ORGANIC DRY EGG WHITES, ORGANIC NON FAT DRY MILK, ORGANIC VIRGIN COCONUT OIL, ORGANIC DRY ROASTED ALMONDS, ORGANIC PUREE VANILLA EXTRACT (CONTAINS ETHYL ALCOHOL).",
+    "additives": [
+      {
+        "substance": "VANILLA, EXTRACT (VANILLA SPP.)",
+        "cas": "8024-06-4",
+        "score": 0.6059
+      },
+      {
+        "substance": "DIETHANOLAMIDE CONDENSATE FROM STRIPPED COCONUT OIL FATTY ACIDS(C10-C18)",
+        "cas": "977103-82-4",
+        "score": 0.6006
+      },
+      {
+        "substance": "EGG WHITE LYSOZYME",
+        "cas": "12650-88-3",
+        "score": 0.5624
+      }
+    ]
+  }
+]

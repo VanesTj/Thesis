@@ -1,0 +1,46 @@
+{
+  "file_id": "in16_2.json",
+  "total_additives": 8,
+  "additives": [
+    {
+      "raw_text": "NATURAL FLAVORS",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "FOOD STARCH-MODIFIED",
+      "ins_number": null,
+      "fda_standard_name": "STARCH, FOOD, MODIFIED"
+    },
+    {
+      "raw_text": "MONOSODIUM GLUTAMATE",
+      "ins_number": "621",
+      "fda_standard_name": "MONOSODIUM GLUTAMATE"
+    },
+    {
+      "raw_text": "PHOSPHORIC ACID",
+      "ins_number": "338",
+      "fda_standard_name": "PHOSPHORIC ACID"
+    },
+    {
+      "raw_text": "XANTHAN GUM",
+      "ins_number": "415",
+      "fda_standard_name": "XANTHAN GUM"
+    },
+    {
+      "raw_text": "SORBIC ACID",
+      "ins_number": "200",
+      "fda_standard_name": "SORBIC ACID"
+    },
+    {
+      "raw_text": "CALCIUM DISODIUM EDTA",
+      "ins_number": "385",
+      "fda_standard_name": "EDTA, CALCIUM DISODIUM"
+    },
+    {
+      "raw_text": "POLYSORBATE 60",
+      "ins_number": "435",
+      "fda_standard_name": "POLYSORBATE 60"
+    }
+  ]
+}

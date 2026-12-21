@@ -1,0 +1,51 @@
+{
+  "file_id": "in105_2.json",
+  "total_additives": 9,
+  "additives": [
+    {
+      "raw_text": "SPIRULINA EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "spirulina extract"
+    },
+    {
+      "raw_text": "TURMERIC OLEORESIN",
+      "ins_number": "100",
+      "fda_standard_name": "TURMERIC, OLEORESIN (CURCUMA LONGA L.)"
+    },
+    {
+      "raw_text": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+      "ins_number": null,
+      "fda_standard_name": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE"
+    },
+    {
+      "raw_text": "VANILLA, EXTRACT (VANILLA SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "VANILLA, EXTRACT (VANILLA SPP.)"
+    },
+    {
+      "raw_text": "LECITHIN (VEGETABLE)",
+      "ins_number": null,
+      "fda_standard_name": "LECITHIN (VEGETABLE)"
+    },
+    {
+      "raw_text": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS",
+      "ins_number": null,
+      "fda_standard_name": "COCOA BUTTER SUBSTITUTE FROM COCONUT OIL, PALM KERNEL OIL OR BOTH OILS"
+    },
+    {
+      "raw_text": "SUGAR BEET JUICE EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "SUGAR BEET JUICE EXTRACT"
+    },
+    {
+      "raw_text": "BETA CAROTENE",
+      "ins_number": "160a",
+      "fda_standard_name": "BETA-CAROTENE"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    }
+  ]
+}

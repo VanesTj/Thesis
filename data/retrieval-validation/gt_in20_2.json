@@ -1,0 +1,101 @@
+{
+  "file_id": "in20_2.json",
+  "total_additives": 19,
+  "additives": [
+    {
+      "raw_text": "MALTITOL",
+      "ins_number": "965(i)",
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "LACTIC ACID",
+      "ins_number": "270",
+      "fda_standard_name": "LACTIC ACID"
+    },
+    {
+      "raw_text": "SOY LECITHIN",
+      "ins_number": "322(i)",
+      "fda_standard_name": "LECITHIN"
+    },
+    {
+      "raw_text": "NATURAL FLAVOR",
+      "ins_number": null,
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "MALTITOL SYRUP",
+      "ins_number": "965(ii)",
+      "fda_standard_name": null
+    },
+    {
+      "raw_text": "HYDROLYZED GELATIN",
+      "ins_number": null,
+      "fda_standard_name": "GELATIN"
+    },
+    {
+      "raw_text": "GLYCERINE",
+      "ins_number": "422",
+      "fda_standard_name": "GLYCERIN"
+    },
+    {
+      "raw_text": "TAPIOCA STARCH",
+      "ins_number": null,
+      "fda_standard_name": "TAPIOCA STARCH"
+    },
+    {
+      "raw_text": "CORNSTARCH",
+      "ins_number": null,
+      "fda_standard_name": "CORNSTARCH"
+    },
+    {
+      "raw_text": "CONFECTIONER'S GLAZE",
+      "ins_number": "904",
+      "fda_standard_name": "SHELLAC, PURIFIED"
+    },
+    {
+      "raw_text": "YELLOW 5",
+      "ins_number": "102",
+      "fda_standard_name": "FD&C YELLOW NO. 5"
+    },
+    {
+      "raw_text": "RED 3",
+      "ins_number": "127",
+      "fda_standard_name": "FD&C RED NO. 3"
+    },
+    {
+      "raw_text": "CARNAUBA WAX",
+      "ins_number": "903",
+      "fda_standard_name": "CARNAUBA WAX (COPERNICIA CERIFERA (ARRUDA) MART.)"
+    },
+    {
+      "raw_text": "BLUE 1",
+      "ins_number": "133",
+      "fda_standard_name": "FD&C BLUE NO. 1"
+    },
+    {
+      "raw_text": "RED 40",
+      "ins_number": "129",
+      "fda_standard_name": "FD&C RED NO. 40"
+    },
+    {
+      "raw_text": "YELLOW 6",
+      "ins_number": "110",
+      "fda_standard_name": "FD&C YELLOW NO. 6"
+    },
+    {
+      "raw_text": "BLUE 2",
+      "ins_number": "132",
+      "fda_standard_name": "FD&C BLUE NO. 2"
+    },
+    {
+      "raw_text": "TOCOPHEROLS",
+      "ins_number": "306",
+      "fda_standard_name": "TOCOPHEROLS"
+    },
+    {
+      "raw_text": "SUCRALOSE",
+      "ins_number": "955",
+      "fda_standard_name": "SUCRALOSE"
+    }
+  ]
+}

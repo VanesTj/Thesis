@@ -1,0 +1,26 @@
+{
+  "file_id": "in71_2.json",
+  "total_additives": 4,
+  "additives": [
+    {
+      "raw_text": "GUAR GUM",
+      "ins_number": "412",
+      "fda_standard_name": "GUAR, GUM (CYAMOPSIS TETRAGONOLOBUS (L.))"
+    },
+    {
+      "raw_text": "LOCUST BEAN GUM",
+      "ins_number": "410",
+      "fda_standard_name": "LOCUST (CAROB) BEAN GUM"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "TRICALCIUM PHOSPHATE",
+      "ins_number": "341(iii)",
+      "fda_standard_name": "CALCIUM PHOSPHATE, TRIBASIC"
+    }
+  ]
+}

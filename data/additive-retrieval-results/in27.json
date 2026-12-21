@@ -1,0 +1,37 @@
+[
+  {
+    "text": "UNBLEACHED WHEAT FLOUR (WHEAT FLOUR, MALTED BARLEY FLOUR), WATER, CANE SUGAR, YEAST, EXPELLER PRESSED CANOLA OIL, CULTURED WHEAT FLOUR, CONTAINS LESS THAN 2% OF THE FOLLOWING: WHOLE WHEAT FLOUR, SALT, WHEAT GLUTEN, ORGANIC DISTILLED WHITE VINEGAR, WHEAT STARCH, SOY LECITHIN (EMULSIFIER), ASCORBIC ACID, MICROBIAL ENZYMES.",
+    "additives": [
+      {
+        "substance": "WHEAT STARCH",
+        "cas": "977052-26-8",
+        "score": 0.672
+      },
+      {
+        "substance": "HYDROXYLATED LECITHIN",
+        "cas": "8029-76-3",
+        "score": 0.656
+      },
+      {
+        "substance": "ASCORBIC ACID",
+        "cas": "50-81-7",
+        "score": 0.6423
+      },
+      {
+        "substance": "YEASTS",
+        "cas": "977030-39-9",
+        "score": 0.6241
+      },
+      {
+        "substance": "WHEAT GLUTEN",
+        "cas": "8002-80-0",
+        "score": 0.6178
+      },
+      {
+        "substance": "ENZYMES, BACTERIAL",
+        "cas": "977143-80-8",
+        "score": 0.6098
+      }
+    ]
+  }
+]

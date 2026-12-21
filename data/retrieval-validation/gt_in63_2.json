@@ -1,0 +1,71 @@
+{
+  "file_id": "in63_2.json",
+  "total_additives": 13,
+  "additives": [
+    {
+      "raw_text": "TAMARIND EXTRACT (TAMARINDUS INDICA L.)",
+      "ins_number": null,
+      "fda_standard_name": "TAMARIND EXTRACT (TAMARINDUS INDICA L.)"
+    },
+    {
+      "raw_text": "TAPIOCA STARCH",
+      "ins_number": null,
+      "fda_standard_name": "TAPIOCA STARCH"
+    },
+    {
+      "raw_text": "MUSTARD FLOUR",
+      "ins_number": null,
+      "fda_standard_name": "MUSTARD FLOUR"
+    },
+    {
+      "raw_text": "CARAMEL COLORING",
+      "ins_number": null,
+      "fda_standard_name": "CARAMEL"
+    },
+    {
+      "raw_text": "MOLASSES (SACCHARUM OFFICINARUM L.)",
+      "ins_number": null,
+      "fda_standard_name": "MOLASSES (SACCHARUM OFFICINARUM L.)"
+    },
+    {
+      "raw_text": "PEPPER, CAYENNE",
+      "ins_number": null,
+      "fda_standard_name": "PEPPER, CAYENNE"
+    },
+    {
+      "raw_text": "CAPSICUM EXTRACT (CAPSICUM SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "CAPSICUM EXTRACT (CAPSICUM SPP.)"
+    },
+    {
+      "raw_text": "HIGH FRUCTOSE CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "HIGH FRUCTOSE CORN SYRUP"
+    },
+    {
+      "raw_text": "LIME, JUICE",
+      "ins_number": null,
+      "fda_standard_name": "LIME, JUICE"
+    },
+    {
+      "raw_text": "GARLIC",
+      "ins_number": null,
+      "fda_standard_name": "GARLIC"
+    },
+    {
+      "raw_text": "CORN SYRUP",
+      "ins_number": null,
+      "fda_standard_name": "CORN SYRUP"
+    },
+    {
+      "raw_text": "CLOVES (EUGENIA SPP.)",
+      "ins_number": null,
+      "fda_standard_name": "CLOVES (EUGENIA SPP.)"
+    },
+    {
+      "raw_text": "APPLE ESSENCE, NATURAL",
+      "ins_number": null,
+      "fda_standard_name": "APPLE ESSENCE, NATURAL"
+    }
+  ]
+}

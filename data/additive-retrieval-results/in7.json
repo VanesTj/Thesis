@@ -1,0 +1,17 @@
+[
+  {
+    "text": "LOWFAT MILK, VITAMIN A PALMITATE, VITAMIN D3.",
+    "additives": [
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.6626
+      },
+      {
+        "substance": "VITAMIN D-3",
+        "cas": "67-97-0",
+        "score": 0.6225
+      }
+    ]
+  }
+]

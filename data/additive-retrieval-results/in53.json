@@ -1,0 +1,37 @@
+[
+  {
+    "text": "FILTERED WATER, HIGH FRUCTOSE CORN SYRUP, PAPAYA PUREE, APPLE JUICE CONCENTRATE, PINEAPPLE JUICE CONCENTRATE, CITRIC ACID, GUM ARABIC, ESTER GUM, NATURAL AND ARTIFICIAL FLAVORS, ASCORBIC ACID (VITAMIN C), YELLOW 6, RED 40.",
+    "additives": [
+      {
+        "substance": "GUM ARABIC, HYDROGEN OCTENYLBUTANE DIOATE",
+        "cas": "455885-22-0",
+        "score": 0.7123
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.657
+      },
+      {
+        "substance": "PAPAIN (CARICA PAPAYA L.)",
+        "cas": "9001-73-4",
+        "score": 0.6546
+      },
+      {
+        "substance": "ASCORBIC ACID",
+        "cas": "50-81-7",
+        "score": 0.6258
+      },
+      {
+        "substance": "HIGH FRUCTOSE CORN SYRUP",
+        "cas": "977042-84-4",
+        "score": 0.5918
+      },
+      {
+        "substance": "ROSIN, GUM OR WOOD, PENTAERYTHRITOL ESTER",
+        "cas": "977045-81-0",
+        "score": 0.5908
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "text": "SOY SAUCE (WATER, WHEAT, SOYBEANS, SALT), SUGAR, BROWN SUGAR, GRANULATED GARLIC, GINGER PUREE (GINGER, WATER), HONEY, SESAME OIL, SESAME SEEDS, DEHYDRATED ONION, SALT, LEMON JUICE CONCENTRATE, YEAST EXTRACT, XANTHAN GUM.",
+    "additives": [
+      {
+        "substance": "XANTHAN GUM",
+        "cas": "11138-66-2",
+        "score": 0.7184
+      },
+      {
+        "substance": "SESAME (SESAMUM INDICUM L.)",
+        "cas": "977052-01-9",
+        "score": 0.7011
+      },
+      {
+        "substance": "BAKERS YEAST EXTRACT",
+        "cas": "8013-01-2",
+        "score": 0.6883
+      },
+      {
+        "substance": "GINGER, OLEORESIN (ZINGIBER OFFICINALE ROSC.)",
+        "cas": "8002-60-6",
+        "score": 0.6041
+      },
+      {
+        "substance": "PEANUT OIL",
+        "cas": "8002-03-7",
+        "score": 0.5767
+      },
+      {
+        "substance": "LIME, JUICE",
+        "cas": "977026-98-4",
+        "score": 0.56
+      }
+    ]
+  }
+]

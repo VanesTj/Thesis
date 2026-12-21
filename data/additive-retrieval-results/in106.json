@@ -1,0 +1,77 @@
+[
+  {
+    "text": "ENRICHED WHEAT FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN, FOLIC ACID), PALM OIL (PALM OIL, SOYBEAN OIL, CANOLA OIL, (VITAMIN E ADDED AS AN ANTIOXIDANT)), SUGAR, POWDERED SUGAR, DEXTROSE, HIGH FRUCTOSE CORN SYRUP, CORN STARCH, SALT, BAKING SODA, CINNAMON, SALT FLOUR, SOY LECITHIN, NATURAL APPLE FLAVOR, VANILLIN (AN ARTIFICIAL FLAVOR), MONOCALCIUM PHOSPHATE.",
+    "additives": [
+      {
+        "substance": "CINNAMON (CINNAMOMUM SPP.)",
+        "cas": "977000-66-0",
+        "score": 0.7065
+      },
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.6988
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6839
+      },
+      {
+        "substance": "DEXTROSE",
+        "cas": "50-99-7",
+        "score": 0.6784
+      },
+      {
+        "substance": "VANILLIN 1,2-BUTYLENE GLYCOL ACETAL",
+        "cas": "63253-24-7",
+        "score": 0.6541
+      },
+      {
+        "substance": "STARCH, FOOD, MODIFIED:GLUCOAMYLASE MODIFIED STARCH",
+        "cas": "977186-02-9",
+        "score": 0.6503
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "APPLE ESSENCE, NATURAL",
+        "cas": "977090-73-5",
+        "score": 0.6402
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6303
+      },
+      {
+        "substance": "LACTALBUMIN PHOSPHATE",
+        "cas": "977051-00-5",
+        "score": 0.5966
+      },
+      {
+        "substance": "HIGH FRUCTOSE CORN SYRUP",
+        "cas": "977042-84-4",
+        "score": 0.5918
+      },
+      {
+        "substance": "COCONUT OIL, REFINED",
+        "cas": "977082-98-6",
+        "score": 0.5648
+      }
+    ]
+  }
+]

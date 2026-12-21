@@ -1,0 +1,102 @@
+[
+  {
+    "text": "ENRICHED FLOUR [WHEAT FLOUR, MALTED BARLEY FLOUR, NIACIN, IRON, THIAMIN MONONITRATE, RIBOFLAVIN, FOLIC ACID], WATER, IMITATION STRAWBERRY FLAKES [SUGAR, VEGETABLE OIL (PALM, PALM KERNEL), WHEAT FLOUR, MALIC ACID, NATURAL AND ARTIFICIAL FLAVOR, TRICALCIUM PHOSPHATE, SODIUM CITRATE, CARAMEL COLOR, RED 40 LAKE, SOY LECITHIN, BLUE 2 LAKE], SOY OIL, WHOLE EGG, LEAVENING [SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, MONOCALCIUM PHOSPHATE], SUGAR, SOY LECITHIN, NONFAT DRY MILK, SALT, NATURAL AND ARTIFICIAL FLAVOR, CALCIUM CARBONATE, DICALCIUM PHOSPHATE, REDUCED IRON, NIACIN, VITAMIN A PALMITATE, PYRIDOXINE HYDROCHLORIDE, RIBOFLAVIN, THIAMINE MONONITRATE, CYANOCOBALAMIN.",
+    "additives": [
+      {
+        "substance": "FOLIC ACID",
+        "cas": "59-30-3",
+        "score": 0.7246
+      },
+      {
+        "substance": "PYRIDOXINE HYDROCHLORIDE",
+        "cas": "58-56-0",
+        "score": 0.6968
+      },
+      {
+        "substance": "CARAMEL",
+        "cas": "8028-89-5",
+        "score": 0.6859
+      },
+      {
+        "substance": "VITAMIN A PALMITATE",
+        "cas": "79-81-2",
+        "score": 0.6626
+      },
+      {
+        "substance": "THIAMINE MONONITRATE",
+        "cas": "532-43-4",
+        "score": 0.6564
+      },
+      {
+        "substance": "RIBOFLAVIN",
+        "cas": "83-88-5",
+        "score": 0.6454
+      },
+      {
+        "substance": "MALIC ACID",
+        "cas": "617-48-1",
+        "score": 0.637
+      },
+      {
+        "substance": "NIACIN",
+        "cas": "59-67-6",
+        "score": 0.6344
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "CALCIUM CARBONATE",
+        "cas": "471-34-1",
+        "score": 0.6283
+      },
+      {
+        "substance": "VITAMIN B-12",
+        "cas": "68-19-9",
+        "score": 0.6252
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.6218
+      },
+      {
+        "substance": "SODIUM BICARBONATE",
+        "cas": "144-55-8",
+        "score": 0.6084
+      },
+      {
+        "substance": "IRON, ELEMENTAL",
+        "cas": "7439-89-6",
+        "score": 0.5973
+      },
+      {
+        "substance": "SODIUM PECTINATE",
+        "cas": "9005-59-8",
+        "score": 0.5931
+      },
+      {
+        "substance": "CALCIUM PHOSPHATE, TRIBASIC",
+        "cas": "7758-87-4",
+        "score": 0.5844
+      },
+      {
+        "substance": "LACTALBUMIN PHOSPHATE",
+        "cas": "977051-00-5",
+        "score": 0.5655
+      },
+      {
+        "substance": "FD&C RED NO. 40, CALCIUM LAKE",
+        "cas": "977011-17-8",
+        "score": 0.5527
+      },
+      {
+        "substance": "CORN ENDOSPERM OIL",
+        "cas": "977010-50-6",
+        "score": 0.5513
+      }
+    ]
+  }
+]

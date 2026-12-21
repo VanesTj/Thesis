@@ -1,0 +1,57 @@
+[
+  {
+    "text": "POPCORN, VEGETABLE OIL (CONTAINS ONE OR MORE OF THE FOLLOWING, CANOLA OIL, COCONUT OIL, CORN OIL, SOYBEAN OIL), MALTODEXTRIN, WHEY, SALT, BUTTERMILK, CHEDDAR CHEESE (PASTEURIZED MILK, CHEESE CULTURES, SALT, ENZYMES), NATURAL FLAVOR, SODIUM PHOSPHATE, SODIUM CITRATE, SOY LECITHIN, ARTIFICIAL COLOR (YELLOW 5, YELLOW 6), AUTOLYZED YEAST EXTRACT.",
+    "additives": [
+      {
+        "substance": "YEAST EXTRACT AUTOLYZED",
+        "cas": "977082-78-2",
+        "score": 0.78
+      },
+      {
+        "substance": "MALTODEXTRIN",
+        "cas": "9050-36-6",
+        "score": 0.752
+      },
+      {
+        "substance": "CORN ENDOSPERM OIL",
+        "cas": "977010-50-6",
+        "score": 0.6908
+      },
+      {
+        "substance": "LECITHIN (VEGETABLE)",
+        "cas": "977092-24-2",
+        "score": 0.6329
+      },
+      {
+        "substance": "FD&C YELLOW NO. 6",
+        "cas": "2783-94-0",
+        "score": 0.6004
+      },
+      {
+        "substance": "SODIUM PECTINATE",
+        "cas": "9005-59-8",
+        "score": 0.5931
+      },
+      {
+        "substance": "SOYA BEAN OIL FATTY ACIDS, HYDROXYLATED",
+        "cas": "977038-88-2",
+        "score": 0.5883
+      },
+      {
+        "substance": "COCONUT OIL, REFINED",
+        "cas": "977082-98-6",
+        "score": 0.5789
+      },
+      {
+        "substance": "COCONUT OIL",
+        "cas": "8001-31-8",
+        "score": 0.573
+      },
+      {
+        "substance": "SODIUM ALUMINUM PHOSPHATE, ACIDIC OR BASIC",
+        "cas": "7785-88-8",
+        "score": 0.5543
+      }
+    ]
+  }
+]

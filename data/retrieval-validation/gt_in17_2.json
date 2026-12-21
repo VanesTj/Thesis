@@ -1,0 +1,21 @@
+{
+  "file_id": "in17_2.json",
+  "total_additives": 3,
+  "additives": [
+    {
+      "raw_text": "YEAST EXTRACT",
+      "ins_number": null,
+      "fda_standard_name": "BAKERS YEAST EXTRACT"
+    },
+    {
+      "raw_text": "CITRIC ACID",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "PAPRIKA OLEORESIN",
+      "ins_number": "160c",
+      "fda_standard_name": "PAPRIKA OLEORESIN (CAPSICUM ANNUUM L.)"
+    }
+  ]
+}

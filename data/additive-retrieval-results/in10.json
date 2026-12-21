@@ -1,0 +1,17 @@
+[
+  {
+    "text": "CONTAINS PURE FILTERED WATER HIGH FRUCTOSE CORN SYRUP, GRAPE JUICE FROM CONCENTRATE LESS THAN 1% OF PEAR AND STRAWBERRY JUICES FROM CONCENTRATE NATURAL FLAVORS, CITRIC ACID (PROVIDES TARTNESS), SUCRALOSE.",
+    "additives": [
+      {
+        "substance": "SUCCISTEARIN",
+        "cas": "27216-62-2",
+        "score": 0.6089
+      },
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.5854
+      }
+    ]
+  }
+]

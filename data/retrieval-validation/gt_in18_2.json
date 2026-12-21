@@ -1,0 +1,26 @@
+{
+  "file_id": "in18_2.json",
+  "total_additives": 4,
+  "additives": [
+    {
+      "raw_text": "Citric Acid",
+      "ins_number": "330",
+      "fda_standard_name": "CITRIC ACID"
+    },
+    {
+      "raw_text": "Propyl Gallate",
+      "ins_number": "310",
+      "fda_standard_name": "PROPYL GALLATE"
+    },
+    {
+      "raw_text": "Monosodium Glutamate",
+      "ins_number": "621",
+      "fda_standard_name": "MONOSODIUM GLUTAMATE"
+    },
+    {
+      "raw_text": "CLARY, OIL (SALVIA SCLAREA L.)",
+      "ins_number": null,
+      "fda_standard_name": "CLARY, OIL (SALVIA SCLAREA L.)"
+    }
+  ]
+}

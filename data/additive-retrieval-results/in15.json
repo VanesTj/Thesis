@@ -1,0 +1,27 @@
+[
+  {
+    "text": "ORGANIC TOMATO PUREE (WATER, ORGANIC TOMATO PASTE, CITRIC ACID), ORGANIC DRIED BLACK BEANS (ORGANIC BLACK BEANS, SALT), ORGANIC JALAPENO PEPPERS, ORGANIC RED BELL PEPPERS, SEA SALT, ORGANIC SUGAR, ORGANIC LIME JUICE CONCENTRATE, ORGANIC WHITE VINEGAR, ORGANIC SPICES, ORGANIC CHIPOTLE POWDER, ORGANIC ONION POWDER, ORGANIC DRIED GARLIC.",
+    "additives": [
+      {
+        "substance": "CITRIC ACID",
+        "cas": "77-92-9",
+        "score": 0.6034
+      },
+      {
+        "substance": "LIME, JUICE",
+        "cas": "977026-98-4",
+        "score": 0.6003
+      },
+      {
+        "substance": "GARLIC",
+        "cas": "977001-81-2",
+        "score": 0.5937
+      },
+      {
+        "substance": "ONION, OIL (ALLIUM CEPA L.)",
+        "cas": "8002-72-0",
+        "score": 0.5633
+      }
+    ]
+  }
+]

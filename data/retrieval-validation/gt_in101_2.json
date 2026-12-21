@@ -1,0 +1,31 @@
+{
+  "file_id": "in101_2.json",
+  "total_additives": 5,
+  "additives": [
+    {
+      "raw_text": "ACETIC ACID",
+      "ins_number": "260",
+      "fda_standard_name": "ACETIC ACID"
+    },
+    {
+      "raw_text": "SODIUM CITRATE",
+      "ins_number": "331",
+      "fda_standard_name": "TRISODIUM CITRATE"
+    },
+    {
+      "raw_text": "CALCIUM CHLORIDE",
+      "ins_number": "509",
+      "fda_standard_name": "CALCIUM CHLORIDE"
+    },
+    {
+      "raw_text": "RENNET",
+      "ins_number": null,
+      "fda_standard_name": "RENNET"
+    },
+    {
+      "raw_text": "SODIUM PECTINATE",
+      "ins_number": null,
+      "fda_standard_name": "SODIUM PECTINATE"
+    }
+  ]
+}
